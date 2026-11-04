@@ -19,7 +19,8 @@
       {
         "group": "Get Started",
         "pages": [
-          "introduction"
+          "introduction",
+          "agents"
         ]
       },
       {
@@ -134,6 +135,12 @@
           }
         ]
       }
+    ]
+  },
+  "markdown": {
+    "instructions": [
+      "Guides for AI agents: https://www.soundverse.ai/agents.md for the Soundverse app and https://platform.soundverse.ai/agents.md for the Enterprise API. How to read this help center: https://help.soundverse.ai/agents.",
+      "The song, music, extend, remix, singing, stem and recognition pages under API Documentation describe the legacy api.soundverse.ai API. New integrations call https://apiv2.soundverse.ai, documented at https://platform.soundverse.ai/docs."
     ]
   },
   "logo": {

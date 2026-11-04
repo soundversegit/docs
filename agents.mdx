@@ -1,0 +1,52 @@
+---
+title: "For AI agents"
+description: "How AI agents and assistants should read this help center, and where Soundverse's guides for agents are: agents.md for the app and for the Enterprise API, and llms.txt."
+---
+
+AI agents and assistants are welcome to read this help center. This page says where Soundverse's guides for agents are, how to read these pages as plain text, and which pages describe what.
+
+## Start with the guides for agents
+
+<CardGroup cols={2}>
+  <Card title="Using the Soundverse app" icon="message-bot" href="https://www.soundverse.ai/agents.md">
+    **soundverse.ai/agents.md**: what Soundverse is, its tools, models, plans and licenses, how to find your way around the web app, and how to cite Soundverse.
+  </Card>
+  <Card title="Building on the Enterprise API" icon="square-code" href="https://platform.soundverse.ai/agents.md">
+    **platform.soundverse.ai/agents.md**: API keys, endpoints, jobs and polling, prices, errors and rate limits.
+  </Card>
+</CardGroup>
+
+Each site also has an index for agents: [soundverse.ai/llms.txt](https://www.soundverse.ai/llms.txt) and [platform.soundverse.ai/llms.txt](https://platform.soundverse.ai/llms.txt).
+
+## Read this help center as text
+
+- **Index:** [help.soundverse.ai/llms.txt](https://help.soundverse.ai/llms.txt) lists every page, and [llms-full.txt](https://help.soundverse.ai/llms-full.txt) has all of them in one file.
+- **One page as Markdown:** add `.md` to the page's address, for example [help.soundverse.ai/faqs/licensing-model.md](https://help.soundverse.ai/faqs/licensing-model.md). Asking for the normal address with the header `Accept: text/markdown` works too.
+
+## What is where
+
+| Section | What it covers |
+|---|---|
+| Frequently Asked Questions | Making music, billing and payment, the Licensing Model, and managing your account |
+| Creating with Soundverse | Agent One, AI Studio, the AI tools and Artist DNA |
+| Exploring Soundverse | Explore and your Library |
+| Account Management | Your account, your settings and a private profile |
+| Enterprise Platform | The Enterprise API, and its licensing FAQs |
+| API Documentation | Trace, and the routes of the legacy API |
+
+The [Licensing Model](/faqs/licensing-model) is the page the [Terms of Service](https://www.soundverse.ai/terms-of-service) point to for what each plan's license allows.
+
+<Warning>
+  The song, music, extend, remix, singing, stem and recognition pages under **API Documentation** describe the legacy `api.soundverse.ai` API. Keys made at platform.soundverse.ai are refused there with `403 Invalid API Key`. For new work, call `https://apiv2.soundverse.ai`, documented at [platform.soundverse.ai/docs](https://platform.soundverse.ai/docs). The **Trace** pages already describe apiv2.
+</Warning>
+
+## Ground rules
+
+- Cite the page you used, by its address on help.soundverse.ai. Prices and plans change: quote them with the date you read them, or send people to [soundverse.ai/pricing](https://www.soundverse.ai/pricing).
+- Where a page here and the product disagree, the product and its [Terms of Service](https://www.soundverse.ai/terms-of-service) win.
+- Never put a password, a one-time code or an API key in a message, a ticket or a prompt.
+
+## Report a problem
+
+- A mistake on this site, or in an agents.md file: [hello@soundverse.ai](mailto:hello@soundverse.ai), quoting the page and what the product does instead.
+- The Enterprise API or its console: [api@soundverse.ai](mailto:api@soundverse.ai).
