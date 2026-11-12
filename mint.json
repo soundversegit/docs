@@ -37,7 +37,7 @@
   "navigation": [
     {
       "group": "Get Started",
-      "pages": ["introduction", "agents"]
+      "pages": ["introduction", "getting-started", "agents"]
     },
     {
       "group": "Frequently Asked Questions",
