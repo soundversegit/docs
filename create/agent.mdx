@@ -11,7 +11,7 @@ title: "Agent"
 * Analyze key / tempo and change them.  
 * Apply audio effects (EQ, reverb, delay, compressor, distortion, etc.).  
 * Layer and merge audio.  
-* Use system abilities (web search, YouTube URL extractor, record / upload / library selection)  
+* Use system abilities (web search, record / upload / library selection)  
 * Maintain context across messages, so follow-ups like “make it a little louder” refer to the last thing you changed.
 
 You always talk to it in natural language. There is no strict syntax.
@@ -25,7 +25,6 @@ You can say:
 * “Use **this** track as reference” (after uploading / recording / choosing from library).  
 * “Take the **song we just generated**…”  
 * “On the **last track**, make the vocals louder.”  
-* “Use the **YouTube link I just pasted** as reference.”  
 * “Use my **DNA model ‘DNA Name’** for style.”
 
 Agent keeps track of the current working song / section unless you switch.
@@ -321,10 +320,10 @@ Usually combined with **Stem Separator** and **Section Analysis**.
 
 * “Generate a new synthwave track in the style of this reference track.”  
 * “Make a similar lo-fi beat but with a different melody.”  
-* “Create a techno track inspired by this YouTube link, but don’t copy the chords.”  
+* “Create a techno track inspired by the track I just uploaded, but don’t copy the chords.”  
 * “Generate 10 background music variations in the style of this game soundtrack.”
 
-You’ll typically supply **reference audio** via upload or YouTube URL extractor.
+You supply the **reference audio** by uploading it or picking it from your library. Agent can’t fetch audio from a YouTube or other link.
 
 #### **2.3.4 Similar Song Generator**
 
@@ -352,14 +351,12 @@ You’ll typically supply **reference audio** via upload or YouTube URL extracto
 
 Agent can then use those references to guide style for generation.
 
-#### **2.4.2 YouTube URL Extractor**
+#### **2.4.2 Links to YouTube, Spotify and other sites**
 
-**What it does:** Takes a YouTube URL and extracts audio as reference.
+Agent can’t fetch a song from a link you paste, such as a YouTube or Spotify link. To use a song as a reference, upload the file or pick it from your library (2.4.3), then ask, for example:
 
-**Things you can say:**
-
-* “Use this YouTube song as a reference for vibe: \[paste URL\].”  
-* “Extract the audio from this link and make a similar instrumental.”  
+* “Use this song as a reference for vibe.”  
+* “Make a similar instrumental to the track I just uploaded.”  
 * “Take the structure of this song and suggest a similar arrangement for my track.”
 
 #### **2.4.3 Recording, Upload, Library Selection**
@@ -401,14 +398,11 @@ Below are concrete multi-step workflows. For each, we show:
 
 1. **Web Search API** → find trending synthwave / related tracks.
 
-2. **YouTube URL Extractor** → optionally pull audio for some of those tracks.
+2. For each new song:
 
-3. For each new song:
+   * **AI Music Generator** (or **AI Song Generator**, for vocals) → create a new synthwave track in the style those tracks share (tempo, mood, sound).
 
-   * **Similar Music Generator / Similar Song Generator** → create new synthwave tracks inspired by those references.  
-   * Optionally **AI Music Generator** → fine-tune prompts (tempo, mood).
-
-4. Present 10 generated synthwave songs.
+3. Present 10 generated synthwave songs.
 
 ### **3.2 Direct Prompted Song Creation**
 
@@ -737,14 +731,14 @@ Agent adjusts the same effect chain with new parameters.
 
 ### **3.9 Reference-driven Generation**
 
-#### **Workflow 21 – Generate similar beats from YouTube reference**
+#### **Workflow 21 – Generate similar beats from a reference track**
 
 **User ask:**  
- “From this YouTube link, generate 5 similar beats without copying the melody.”
+ “From the track I just uploaded, generate 5 similar beats without copying the melody.”
 
 **Tool sequence:**
 
-1. **YouTube URL Extractor** → pull audio.
+1. **Upload or Library Selection** → you upload the track or pick it from your library. Agent can’t fetch audio from a YouTube link.
 
 2. **Section Analysis & Key/Tempo** → understand structure, BPM, key.
 
@@ -1024,9 +1018,9 @@ Examples:
 
 * **Reference context**
 
-  1. “Use this YouTube song as reference.” (paste URL)
+  1. “Use this song as reference.” (after you upload it or pick it from your library)
 
-  2. *Agent extracts and generates similar track.*
+  2. *Agent generates a similar track.*
 
   3. “Make another one but slower and with more atmospheric pads.”  
       → Agent keeps using same reference song unless you change it.
