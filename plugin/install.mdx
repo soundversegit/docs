@@ -49,7 +49,11 @@ Plug-ins go to `/usr/lib/vst3` and `/usr/lib/clap`.
 
 ## Uninstall on Mac
 
-There's no uninstaller app on Mac yet. Quit your DAW, open **Terminal** and run:
+Quit your DAW, then open **Applications › Uninstall Soundverse AI VST**, click **Uninstall** and enter your Mac password. It removes Soundverse AI VST, Soundverse AI FX and Soundverse AI Instrument (VST3, Audio Unit and CLAP) and the Soundverse app, then removes itself. Your plugins and Library on soundverse.ai aren't touched.
+
+<Accordion title="Installed before beta 8? Uninstall from Terminal">
+
+Versions before beta 8 don't include the uninstaller app. Open **Terminal** and run:
 
 ```bash
 sudo rm -rf "/Library/Audio/Plug-Ins/VST3/Soundverse.vst3" "/Library/Audio/Plug-Ins/VST3/Soundverse Instrument.vst3" \
@@ -58,4 +62,8 @@ sudo rm -rf "/Library/Audio/Plug-Ins/VST3/Soundverse.vst3" "/Library/Audio/Plug-
 for p in $(pkgutil --pkgs | grep ai.soundverse); do sudo pkgutil --forget "$p"; done
 ```
 
-This removes the plug-ins from your Mac only. Your plugins and Library on soundverse.ai aren't touched.
+</Accordion>
+
+## Updates
+
+When a new version is out, Soundverse AI VST shows a bar at the top of its window: **Download** gets the new installer (quit your DAW before running it), **Later** hides that version. Your settings, sign-in and plugins carry over.
