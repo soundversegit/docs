@@ -1,0 +1,36 @@
+---
+title: 'ChatGPT'
+description: 'Add Soundverse to ChatGPT on the web as a custom MCP server, then make music from any chat.'
+---
+
+You need a ChatGPT plan that lets you add custom MCP servers. On a work account, ask your admin.
+
+<Steps>
+  <Step title="Open Plugins">
+    In ChatGPT on the web, open **Plugins** in the left sidebar, click **Add** and choose **Add custom MCP server**.
+  </Step>
+  <Step title="Enter the server">
+    Name it **Soundverse** and set the server URL to `https://mcp.soundverse.ai/mcp` (no slash at the end).
+  </Step>
+  <Step title="Set up OAuth">
+    Choose **OAuth**, open **Advanced OAuth settings** and pick **User-Defined OAuth Client**. Enter the Client ID `jt7cp9hv4m9idkuyv2gt0` and leave the Client Secret empty.
+  </Step>
+  <Step title="Sign in">
+    Click **Connect** and sign in with your Soundverse account.
+  </Step>
+  <Step title="Use it in a chat">
+    In a chat, click **+** and choose **Soundverse**. Then ask for music.
+  </Step>
+</Steps>
+
+## Approvals
+
+ChatGPT may ask before a Soundverse action: **Always allow**, **Deny** or **Allow once**.
+
+## Where your music goes
+
+Your songs are saved to your [Soundverse Library](https://www.soundverse.ai/library) under **Audios**. ChatGPT tells you when one is ready, but it doesn't play in the chat.
+
+**ChatGPT says it can't use Soundverse?** Open **Plugins**, switch to **Personal**, open **Soundverse** and click **Connect** to finish signing in.
+
+See [Soundverse MCP](/create/mcp/overview) for example requests and more fixes.

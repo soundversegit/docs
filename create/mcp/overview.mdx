@@ -1,0 +1,51 @@
+---
+title: 'Soundverse MCP'
+description: 'Make music from Claude or ChatGPT: connect your Soundverse account once, then ask for songs, stems and vocal swaps in the chat.'
+---
+
+Soundverse MCP connects an AI assistant to your Soundverse account. You ask for music in the chat, and the track lands in your Soundverse Library. You don't need to switch tabs or copy anything.
+
+<CardGroup cols={2}>
+  <Card title="Claude" icon="message" href="/create/mcp/claude">
+    Add Soundverse as a custom connector
+  </Card>
+  <Card title="ChatGPT" icon="comments" href="/create/mcp/chatgpt">
+    Add Soundverse as a custom MCP server
+  </Card>
+</CardGroup>
+
+## What you need
+
+Both assistants use the same two values:
+
+| | |
+|---|---|
+| **MCP server URL** | `https://mcp.soundverse.ai/mcp` (no slash at the end) |
+| **OAuth Client ID** | `jt7cp9hv4m9idkuyv2gt0` (leave the Client Secret empty) |
+
+The Client ID is safe to share. There is no secret.
+
+## What you can ask
+
+Ask the way you would in the app:
+
+- "Write and generate an upbeat pop song about a road trip."
+- "Turn this hum into a full song." (attach the audio)
+- "Swap the vocals on this track for something warmer."
+- "Pull the stems from this song."
+
+The assistant tells you in the chat when the track is done. The track itself is in your [Soundverse Library](https://www.soundverse.ai/library), under **Audios**. It doesn't play inside the conversation: open your Library to listen, download it or keep editing.
+
+Everything you make uses your Soundverse plan's tokens, at the same prices as on the web.
+
+## Something not working?
+
+- **Authorization failed:** check the Client ID, and make sure the Client Secret is empty.
+- **Can't reach the server:** check the URL. No typos and no slash at the end.
+- **Something stuck:** remove the connector and add it again.
+
+<Note>
+Gemini and Grok aren't supported yet.
+</Note>
+
+Soundverse is not affiliated with or endorsed by Anthropic or OpenAI. Claude is a trademark of Anthropic; ChatGPT and OpenAI are trademarks of OpenAI.
