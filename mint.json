@@ -68,7 +68,7 @@
     },
     {
       "group": " Enterprise Platform",
-      "pages": ["api_documentation",
+      "pages": [
         "enterprise-api/faqs"
     
     ]
