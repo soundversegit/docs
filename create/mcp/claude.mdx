@@ -1,0 +1,34 @@
+---
+title: 'Claude'
+description: 'Add Soundverse to Claude as a custom connector, then make music from any chat.'
+---
+
+Works on any Claude plan. The Free plan allows one custom connector.
+
+<Steps>
+  <Step title="Open Connectors">
+    In Claude, go to **Customize › Connectors**, click **Add** and choose **Add custom connector**.
+  </Step>
+  <Step title="Enter the server">
+    Name it **Soundverse** and set the server URL to `https://mcp.soundverse.ai/mcp` (no slash at the end).
+  </Step>
+  <Step title="Use your own OAuth client">
+    Open the advanced settings, choose **Use your own OAuth client**, enter the Client ID `jt7cp9hv4m9idkuyv2gt0` and leave the Client Secret empty. Click **Add**.
+  </Step>
+  <Step title="Sign in">
+    Click **Connect** and sign in with your Soundverse account.
+  </Step>
+  <Step title="Turn it on in a chat">
+    In a chat, click **+ › Connectors** and switch **Soundverse** on. Then ask for music.
+  </Step>
+</Steps>
+
+## Approvals
+
+Claude asks before each Soundverse action by default. In the connector's settings you can set each tool to **Needs approval**, **Always allow** or **Blocked**.
+
+## Where your music goes
+
+Your songs are saved to your [Soundverse Library](https://www.soundverse.ai/library). Claude tells you when one is ready, but it doesn't play in the chat.
+
+See [Soundverse MCP](/create/mcp/overview) for example requests and fixes for common problems.

@@ -180,17 +180,25 @@
           "create/models",
           "create/dj-one",
           "create/dna-faqs",
-          "create/dna-help-center"
-        ]
-      },
-      {
-        "group": "Soundverse AI VST",
-        "pages": [
-          "plugin/overview",
-          "plugin/install",
-          "plugin/daws",
-          "plugin/build-a-plugin",
-          "plugin/troubleshooting"
+          "create/dna-help-center",
+          {
+            "group": "Soundverse AI VST",
+            "pages": [
+              "plugin/overview",
+              "plugin/install",
+              "plugin/daws",
+              "plugin/build-a-plugin",
+              "plugin/troubleshooting"
+            ]
+          },
+          {
+            "group": "Soundverse MCP",
+            "pages": [
+              "create/mcp/overview",
+              "create/mcp/claude",
+              "create/mcp/chatgpt"
+            ]
+          }
         ]
       },
       {
