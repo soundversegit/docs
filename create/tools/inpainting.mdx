@@ -22,8 +22,16 @@ Inpainting is Soundverse's AI music inpainting tool: it regenerates a section of
 3. **Add lyrics or style tags.** Type the new lyrics and, if you like, up to 5 style tags; on the default model the lyrics are sung word for word. Turn on Instrumental for a section with no vocals, then pick at least one style tag.
 4. **Create and compare.** Click Generate in Chat and Agent One returns the full song with the section replaced, sometimes in more than one version. Compare it with the original and run it again with different lyrics or tags if you need to.
 
+**Also in the panel:** a **Model** picker (Soundverse v6 by default), **Help me write** for new lyrics, and up to 5 optional **Style** tags. Sections of up to about a minute work best on the default model.
+
 <Frame>
   <img src="/images/tools/inpainting-panel.webp" alt="The Inpainting panel" width="360" />
+</Frame>
+
+## What you get
+
+<Frame>
+  <img src="/images/tools/inpainting-result.webp" alt="An Inpainting result in the chat" />
 </Frame>
 
 ## Questions
@@ -35,9 +43,6 @@ Inpainting is Soundverse's AI music inpainting tool: it regenerates a section of
   <Accordion title="Can I use the edited song commercially?">
     On the Free plan, what you make on Soundverse is for personal use. Paid plans add a commercial license; the Pricing page lists what each plan covers. Inpainting itself needs the Creator plan or above, and you need the rights to any song you upload and edit.
   </Accordion>
-  <Accordion title="How long a section can Inpainting rewrite?">
-    On the default model, Inpainting rewrites up to about a minute at a time, and much longer selections have failed. For a bigger change, rewrite the song in shorter sections, or use AI Remix to rework the whole track in a new style. A selection that runs past the end of the song is trimmed to fit rather than refused.
-  </Accordion>
   <Accordion title="Do I have to write new lyrics?">
     On the default model, yes for a sung section: Inpainting sings the new lyrics word for word, and style tags are optional. With Instrumental on, no lyrics are sent and you pick at least one style tag, up to 5, to describe the part. The other model in the picker can leave the lyrics empty and re-sing the words already there.
   </Accordion>
@@ -46,5 +51,8 @@ Inpainting is Soundverse's AI music inpainting tool: it regenerates a section of
   </Accordion>
   <Accordion title="What files does Inpainting accept?">
     Inpainting takes one song from your Library or your device as an MP3, WAV, AAC, OGG, M4A or FLAC file. The whole song is the input, and only the section you select on its waveform is regenerated. You need the rights to anything you upload.
+  </Accordion>
+  <Accordion title="How is Inpainting different from Extend Music?">
+    Inpainting rewrites a section inside a song and keeps everything outside that section the same. Extend Music, another Soundverse tool, adds new material to the start or end of a track, so the song gets longer. Use Inpainting to change what's already there, and Extend Music when you need more of it.
   </Accordion>
 </AccordionGroup>

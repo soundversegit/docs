@@ -25,12 +25,15 @@ Audio to JS turns a short one-shot sound into a JavaScript file that rebuilds it
   <img src="/images/tools/audio-to-js-panel.webp" alt="The Audio to JS panel" width="360" />
 </Frame>
 
+## What you get
+
+<Frame>
+  <img src="/images/tools/audio-to-js-result.webp" alt="An Audio to JS result in the chat" />
+</Frame>
+
 ## Questions
 
 <AccordionGroup>
-  <Accordion title="How close is the recreation to my sound?">
-    Audio to JS makes an imitation, not a copy: it rebuilds the sound from oscillators, noise, filters and envelopes. It renders each attempt, scores it against your sound and keeps the closest, so play Original and Recreated to judge it. Short, synthetic sounds such as kicks, blips and lasers come closest. Regenerate gives a fresh take, and in the chat you can ask for changes in your own words.
-  </Accordion>
   <Accordion title="Can I use the JavaScript file in my app or game?">
     On the Free plan, what you make on Soundverse is for personal use. Paid plans add a commercial license; the Pricing page lists what each plan covers. You also need the rights to the sound you upload.
   </Accordion>
@@ -38,7 +41,7 @@ Audio to JS turns a short one-shot sound into a JavaScript file that rebuilds it
     It takes one-shot sounds of up to 5 seconds once silence is trimmed, so not songs, melodies or loops. A silent file has nothing to recreate. It runs in chat, not inside AI Studio. To make a new sound effect from a description instead, use AI Sound Effects Generator.
   </Accordion>
   <Accordion title="How do I use the downloaded file?">
-    Import play from the file and call it from a click or another user action, since browsers only start audio after one. play() can take your own AudioContext, a start time and settings, and renderToBuffer() renders the sound to an AudioBuffer ahead of time, so the first play is instant. Change the SETTINGS block, or pass your own settings, to shape the sound.
+    Import `play` from the file and call it from a click or another user action, since browsers only start audio after one. play() can take your own AudioContext, a start time and settings, and renderToBuffer() renders the sound to an AudioBuffer ahead of time, so the first play is instant. Change the SETTINGS block, or pass your own settings, to shape the sound.
   </Accordion>
   <Accordion title="Is there an audio file inside the .js?">
     No. The file holds the sound's recipe as numbers, plus a synthesis engine that builds the sound with the Web Audio API each time it plays. The AI writes only the recipe; the code is Soundverse's own engine, the same in every file.

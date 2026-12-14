@@ -21,8 +21,16 @@ AI Vocal Quantizer is Soundverse's timing correction for a vocal. It finds the t
 3. **Set the grid.** Leave Auto-detect tempo on or type the tempo, from 60 to 200 BPM. Pick a grid of 1/4, 1/8, 1/16 or 1/32 notes and a Quantize strength, 50% by default.
 4. **Quantize and listen.** Click Quantize Vocal. The tightened vocal arrives in your chat and is saved to your Library, with the tempo used, the phrases found and the largest correction.
 
+**Also in the panel:** **Preserve formants** keeps the voice sounding natural when timing changes.
+
 <Frame>
   <img src="/images/tools/ai-vocal-quantizer-panel.webp" alt="The AI Vocal Quantizer panel" width="360" />
+</Frame>
+
+## What you get
+
+<Frame>
+  <img src="/images/tools/ai-vocal-quantizer-result.webp" alt="An AI Vocal Quantizer result in the chat" />
 </Frame>
 
 ## Questions
@@ -41,7 +49,7 @@ AI Vocal Quantizer is Soundverse's timing correction for a vocal. It finds the t
     1/16 notes is the default. A coarser grid, 1/8 or 1/4, gives each phrase fewer places to land, on bigger beats, and 1/32 gives it more, closer together. The grid follows the tempo, so set the tempo correctly or add the instrumental.
   </Accordion>
   <Accordion title="How does AI Vocal Quantizer split a vocal into phrases?">
-    A new phrase starts after 200 milliseconds of quiet, and each phrase moves as a whole toward its nearest grid line. That keeps the words of a phrase together. The result says how many phrases it found, the tempo it used and the largest correction it made.
+    Each phrase moves as a whole toward its nearest grid line. That keeps the words of a phrase together. The result says how many phrases it found, the tempo it used and the largest correction it made.
   </Accordion>
   <Accordion title="Does AI Vocal Quantizer fix pitch too?">
     No. AI Vocal Quantizer changes timing only. To correct the pitch, use AI Autotune, or use AI Vocal Producer to clean, tune, time and polish a vocal in one run.

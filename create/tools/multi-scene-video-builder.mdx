@@ -21,6 +21,8 @@ Multi-Scene Video Builder is a multi-scene video generator in Soundverse: you pl
 3. **Pin the frames.** Add a first frame to set where a scene starts and an optional last frame to set where it ends. The last frame unlocks once the scene has a first frame.
 4. **Choose the output and create.** Pick Single video for one stitched cut or Multiple videos for one file per scene, then click Create. Agent One films each scene in turn and delivers the result in your chat.
 
+**Also in the panel:** **Global references** (up to 3 audio or video files, 15 seconds combined) that guide every scene, plus **Resolution**, **Aspect Ratio** and **Output Mode** (one stitched video, or one file per scene).
+
 <Frame>
   <img src="/images/tools/multi-scene-video-builder-panel.webp" alt="The Multi-Scene Video Builder panel" width="360" />
 </Frame>
@@ -28,9 +30,6 @@ Multi-Scene Video Builder is a multi-scene video generator in Soundverse: you pl
 ## Questions
 
 <AccordionGroup>
-  <Accordion title="How many tokens does a multi-scene video use?">
-    Multi-Scene Video Builder bills each scene by the second, about 600 tokens a second at the default 720p, so a default 8-second scene is about 4,800 tokens. Joining scenes adds a small stitching charge, and Agent One, which runs the scenes, adds its own. To start, a scene needs 1,600 tokens a second free, with the unused part returned when it finishes, so a default scene needs about 12,800: more than Creator's 4,000 or Pro's 10,000 a month. Plan on a top-up, or Max, which starts at 25,000.
-  </Accordion>
   <Accordion title="How do I keep a character consistent across scenes?">
     Multi-Scene Video Builder generates each scene separately, so the most reliable way to keep a character or place consistent is to give the scenes first frames that show it. Describing the same character and setting in each scene helps too, and with Auto-generate direction off you can describe the characters and environment once for the whole video.
   </Accordion>
@@ -45,5 +44,8 @@ Multi-Scene Video Builder is a multi-scene video generator in Soundverse: you pl
   </Accordion>
   <Accordion title="Do I need a first and last frame for every scene?">
     No. Each scene in Multi-Scene Video Builder needs either a description or a first frame, and Create stays unavailable until every scene has one of them. A last frame is optional and only becomes available after you add a first frame. Frames are images you pick from your Library, and you need the rights to any image you use.
+  </Accordion>
+  <Accordion title="Does Multi-Scene Video Builder stitch the scenes together?">
+    Yes, if you choose Single video as the Output Mode: Multi-Scene Video Builder joins the scenes in order into one continuous video. Choose Multiple videos to get each scene as its own clip instead. Results appear in your Agent One chat.
   </Accordion>
 </AccordionGroup>

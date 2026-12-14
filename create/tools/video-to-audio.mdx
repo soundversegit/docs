@@ -7,8 +7,8 @@ Describe and Generate Audio is Soundverse's AI video to audio action in AI Studi
 
 ## Before you start
 
-- **Plan:** Creator and above. Needs Creator or above: it starts with the AI Video Describer, a Creator tool.
-- **Cost:** the panel shows the estimated cost before you run it.
+- **Plan:** Creator and above.
+- **Cost:** describing the video costs about 87 tokens a minute; generating the music, effects and dialogue costs extra. The confirm dialog shows the total before anything runs.
 
 | Run | Tokens |
 | --- | --- |
@@ -30,9 +30,6 @@ Describe and Generate Audio is Soundverse's AI video to audio action in AI Studi
   <Accordion title="Can I use the soundtrack commercially?">
     On the Free plan, what you make is for personal use. Paid plans add a commercial license; the Pricing page lists what each plan covers. Describe and Generate Audio needs Creator or above. You need the rights to anything you upload, including the video you add to AI Studio.
   </Accordion>
-  <Accordion title="Where does Describe and Generate Audio fall short?">
-    Describe and Generate Audio only generates what the video's description lists, so a moment the description misses gets no audio. Music cues stop at five minutes, hourly limits can hold some clips back, and your plan's track limit applies, since a run adds up to three tracks. Dialogue voices are picked automatically from the speaker labels.
-  </Accordion>
   <Accordion title="How do I add music, sound effects and dialogue to a video with AI?">
     Add your video to a Soundverse AI Studio project, right-click the clip, open AI Tools and choose Describe and Generate Audio. In the Generate audio for this video? dialog, tick what you want, check the tokens and click Generate All. A progress toast counts the clips as they land, and you can stop the run from it.
   </Accordion>
@@ -41,5 +38,8 @@ Describe and Generate Audio is Soundverse's AI video to audio action in AI Studi
   </Accordion>
   <Accordion title="How is Describe and Generate Audio different from Video to SFX?">
     AI Video Describer writes a timed breakdown of a video's scenes, dialogue, effects and music. Describe and Generate Audio runs it first if needed, then turns that breakdown into audio. Video to SFX makes sound effects only. Use Describe and Generate Audio when you want music, effects and dialogue together as a first full soundtrack.
+  </Accordion>
+  <Accordion title="Can I redo a clip I don't like?">
+    Yes. Every clip a Describe and Generate Audio run makes can be regenerated on its own: right-click it and choose Regenerate to get a fresh take on a new track below it, with its token cost shown in the menu. If some clips fail, the summary toast offers Retry Failed.
   </Accordion>
 </AccordionGroup>
