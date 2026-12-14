@@ -180,7 +180,20 @@
         "pages": [
           "create/agent",
           "create/ai-studio",
-          "create/ai-tools",
+          {
+            "group": "AI Tools",
+            "pages": [
+              "create/ai-tools",
+              "create/tools/ai-song-generator",
+              "create/tools/ai-music-generator",
+              "create/tools/ai-lyrics-writer",
+              "create/tools/ai-image-generator",
+              "create/tools/ai-video-generator",
+              "create/tools/ai-remix",
+              "create/tools/extend-music",
+              "create/tools/stem-separator"
+            ]
+          },
           "create/models",
           "create/dj-one",
           "create/dna-faqs",
