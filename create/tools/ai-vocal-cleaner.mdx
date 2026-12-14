@@ -1,0 +1,49 @@
+---
+title: 'AI Vocal Cleaner'
+description: 'Remove background noise, hum and clicks from a vocal, tame harsh S and P sounds, and set its loudness.'
+---
+
+AI Vocal Cleaner is Soundverse's cleanup step for a raw vocal recording. It removes background noise, hum and clicks, softens harsh S and SH sounds, reduces P and B pops, and sets the vocal to a standard loudness, −18 LUFS by default. You get the cleaned vocal as a new file, with a note of how much noise came out. It's for singers, podcasters and producers whose takes were recorded outside a treated studio.
+
+## Before you start
+
+- **Plan:** every plan, including Free.
+- **Cost:** the panel shows the estimated cost before you run it.
+
+| Run | Tokens |
+| --- | --- |
+| Clean a 3-minute vocal | 108 (36 a minute of vocal) |
+
+## How to use it
+
+1. **Open AI Vocal Cleaner.** Choose AI Vocal Cleaner in the Vocal Production section of AI Tools.
+2. **Add the vocal.** Pick a vocal from your Library, upload one or record it in the panel: WAV, MP3, M4A or FLAC, up to 10 minutes. A full song needs Stem Separator first.
+3. **Set the cleanup.** Set Cleanup strength, 70% by default, leave De-ess and De-plosive on or turn them off, and pick a Loudness target: None, −23, −18 or −14 LUFS.
+4. **Clean and listen.** Click Clean Vocal. The cleaned vocal arrives in your chat and is saved to your Library, with the noise removed, the S and P sounds tamed and the loudness it was set to.
+
+<Frame>
+  <img src="/images/tools/ai-vocal-cleaner-panel.webp" alt="The AI Vocal Cleaner panel" width="360" />
+</Frame>
+
+## Questions
+
+<AccordionGroup>
+  <Accordion title="How clean will my vocal be?">
+    AI Vocal Cleaner removes background noise, hum and clicks, and the result says how many decibels of noise came out and the noise floor that's left. A higher Cleanup strength removes more but can start to sound processed, so raise it a step at a time and listen. Start from a vocal recorded on its own, without music in the background.
+  </Accordion>
+  <Accordion title="Can I use the cleaned vocal commercially?">
+    On the Free plan, what you make on Soundverse is for personal use. Paid plans add a commercial license; the Pricing page lists what each plan covers. AI Vocal Cleaner processes a vocal you bring, so you need the rights to the recording.
+  </Accordion>
+  <Accordion title="What can't AI Vocal Cleaner do?">
+    It cleans one solo vocal, not a mixed song, so split a song with Stem Separator first. It doesn't tune, re-time or add effects to the vocal, and its loudness is a fixed target, not a match to another track. A vocal can be 1 second to 10 minutes long.
+  </Accordion>
+  <Accordion title="What do De-ess and De-plosive do?">
+    De-ess calms harsh S and SH sounds by turning down the top of the voice only where it spikes, so the vocal doesn't sound dull. De-plosive reduces the thump of P and B pops by turning down the low end only where it bursts. Both are on by default, and each can be turned off in the panel.
+  </Accordion>
+  <Accordion title="Which loudness target should I pick?">
+    −18 LUFS, the default, suits a vocal for streaming. −23 LUFS is the broadcast level, and −14 LUFS makes a loud vocal. Choose None to keep the vocal's own level. Whichever you pick, AI Vocal Cleaner keeps the peaks under −1 dB.
+  </Accordion>
+  <Accordion title="How is AI Vocal Cleaner different from AI Vocal Producer?">
+    AI Vocal Cleaner only cleans the recording. AI Vocal Producer runs the cleanup and then corrects the pitch, tightens the timing, adds effects and levels the vocal, all in one run, at 59 tokens a minute instead of 36. Clean first when you want to tune or add effects your own way.
+  </Accordion>
+</AccordionGroup>

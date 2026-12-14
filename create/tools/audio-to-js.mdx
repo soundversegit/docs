@@ -1,0 +1,49 @@
+---
+title: 'Audio to JS'
+description: 'Turn a short sound into a JavaScript file that recreates it with the Web Audio API, with no audio file inside.'
+---
+
+Audio to JS turns a short one-shot sound into a JavaScript file that rebuilds it with the Web Audio API, from oscillators, noise, filters and envelopes, with no audio file inside. Soundverse listens to your sound and writes a recipe for it, then builds the sound and scores it against the original, revising and trying again while it isn't close enough, and keeps the closest attempt. In the chat you play the original and the recreation side by side, see the file's settings and download the .js. It's for web and game developers and designers who want sounds in code.
+
+## Before you start
+
+- **Plan:** every plan, including Free.
+- **Cost:** the panel shows the estimated cost before you run it.
+
+| Run | Tokens |
+| --- | --- |
+| Recreate one sound as a JavaScript file | 100 |
+
+## How to use it
+
+1. **Open Audio to JS.** Choose Audio to JS in the Create section of AI Tools.
+2. **Add a one-shot sound.** Pick a sound from your Library or upload one: a kick, a UI blip, a laser or a riser in MP3, WAV, AAC, OGG, M4A, MP4 or FLAC, up to 5 seconds once silence is trimmed.
+3. **Generate in chat.** Click Generate in Chat. Step cards show Audio to JS listening to the sound, then building and comparing each attempt.
+4. **Compare and download.** Play Original and Recreated, switch with A/B, and click Download .js. Regenerate makes a fresh take, or tell the chat what to change, such as “less noise”.
+
+<Frame>
+  <img src="/images/tools/audio-to-js-panel.webp" alt="The Audio to JS panel" width="360" />
+</Frame>
+
+## Questions
+
+<AccordionGroup>
+  <Accordion title="How close is the recreation to my sound?">
+    Audio to JS makes an imitation, not a copy: it rebuilds the sound from oscillators, noise, filters and envelopes. It renders each attempt, scores it against your sound and keeps the closest, so play Original and Recreated to judge it. Short, synthetic sounds such as kicks, blips and lasers come closest. Regenerate gives a fresh take, and in the chat you can ask for changes in your own words.
+  </Accordion>
+  <Accordion title="Can I use the JavaScript file in my app or game?">
+    On the Free plan, what you make on Soundverse is for personal use. Paid plans add a commercial license; the Pricing page lists what each plan covers. You also need the rights to the sound you upload.
+  </Accordion>
+  <Accordion title="What can't Audio to JS do?">
+    It takes one-shot sounds of up to 5 seconds once silence is trimmed, so not songs, melodies or loops. A silent file has nothing to recreate. It runs in chat, not inside AI Studio. To make a new sound effect from a description instead, use AI Sound Effects Generator.
+  </Accordion>
+  <Accordion title="How do I use the downloaded file?">
+    Import play from the file and call it from a click or another user action, since browsers only start audio after one. play() can take your own AudioContext, a start time and settings, and renderToBuffer() renders the sound to an AudioBuffer ahead of time, so the first play is instant. Change the SETTINGS block, or pass your own settings, to shape the sound.
+  </Accordion>
+  <Accordion title="Is there an audio file inside the .js?">
+    No. The file holds the sound's recipe as numbers, plus a synthesis engine that builds the sound with the Web Audio API each time it plays. The AI writes only the recipe; the code is Soundverse's own engine, the same in every file.
+  </Accordion>
+  <Accordion title="Can I change the sound after it's made?">
+    Yes. Edit the SETTINGS block at the top of the file: pitch in semitones, length, brightness, noise, drive, reverb and volume, plus each layer's level and, where it has them, its pitch and decay. Or tell the chat what to change, such as “punchier attack” or “lower”, and Agent One revises the same recipe in a new run, at the tool's price plus the agent's own steps.
+  </Accordion>
+</AccordionGroup>

@@ -1,0 +1,49 @@
+---
+title: 'Train Instrument Model'
+description: 'Train an AI model of an instrument you play, then hum a line and hear it played in that sound.'
+---
+
+Train Instrument Model builds an AI instrument model from at least 10 minutes of recordings of an instrument you play. It is for players and producers who want their own instrument's sound, such as a cello or a sitar, playable with their voice. When training finishes, hum or sing a line in Voice to Instrument and hear it come back as your instrument.
+
+## Before you start
+
+- **Plan:** Creator and above.
+- **Cost:** the panel shows the estimated cost before you run it.
+
+| Run | Tokens |
+| --- | --- |
+| Train at 180 epochs (the default) | 5,700 (30 an epoch) |
+
+## How to use it
+
+1. **Name your instrument.** Open Train Instrument Model under Build & Train in AI Tools and type an Instrument name, such as My Nylon Guitar.
+2. **Add your recordings.** Pick at least 10 minutes of solo, dry recordings from your Library, each at least 60 seconds, covering low to high notes played both soft and loud.
+3. **Set quality and visibility.** Slide Training quality from 10 epochs (Fast) to 350 (Studio); 180 is the default. Keep the model Private or make it Public, then turn on the consent switch.
+4. **Train, then play it.** Press Start Training and follow each epoch in the chat. When it finishes, your model is under My DNA and in Voice to Instrument, under Yours.
+
+<Frame>
+  <img src="/images/tools/train-instrument-model-panel.webp" alt="The Train Instrument Model panel" width="360" />
+</Frame>
+
+## Questions
+
+<AccordionGroup>
+  <Accordion title="How many tokens does Train Instrument Model use?">
+    Train Instrument Model costs 300 tokens plus 30 for each epoch: 600 at 10 epochs, 5,700 at the default 180, and 10,800 at 350. The default is more than the 4,000 tokens the Creator plan adds each month, so on Creator, train with fewer epochs or add a top-up, or choose Pro, which adds 10,000 a month. Playing your model in Voice to Instrument then costs 150 tokens a run.
+  </Accordion>
+  <Accordion title="What are the limits of an instrument model?">
+    Train Instrument Model learns only from the recordings you give it, so cover the instrument's full range at different strengths; background music, noise or other instruments in the takes lower quality. It doesn't compose or arrange by itself: it gives Voice to Instrument a new sound for your melodies. Built-in presets such as sitar, bansuri and flute need no training at all.
+  </Accordion>
+  <Accordion title="Can I train a model on recordings I didn't make?">
+    Only if you are licensed to use them. Train Instrument Model asks you to confirm “I own these recordings or am licensed to use them”, and Start Training stays disabled until you switch it on. Recordings of your own playing are the simplest and safest source. You need the rights to anything you upload.
+  </Accordion>
+  <Accordion title="How long does it take to train an instrument model?">
+    Train Instrument Model runs the same background training as Train Voice Model, so a model is ready hours after you press Start Training, not minutes. Higher Training quality settings take longer, from 10 epochs at the Fast end to 350 at Studio. The chat shows each epoch, and Voice to Instrument lists the run as Training until it is ready.
+  </Accordion>
+  <Accordion title="What recordings do I need to train an instrument model?">
+    Train Instrument Model needs at least 10 minutes of solo, dry, close-miked recordings of one instrument, with each clip at least 60 seconds long. Cover the whole range from low to high notes at different strengths, and include sustained notes and articulations so the model captures the instrument's true timbre. Train Instrument Model takes MP3, WAV, FLAC and M4A files from your Library.
+  </Accordion>
+  <Accordion title="How do I play my instrument model after training?">
+    Open Voice to Instrument, add a hummed or sung melody, and choose your trained model under the Yours tab. Voice to Instrument maps the pitch and rhythm of your line onto the instrument you trained, so a hummed phrase comes back as your cello or guitar. Models you trained with Train Instrument Model also appear under My DNA.
+  </Accordion>
+</AccordionGroup>

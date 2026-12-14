@@ -1,0 +1,334 @@
+---
+title: 'Agent One commands by tool'
+description: 'What to ask Agent One for each tool, with example requests.'
+---
+
+Below, for each tool/capability we list **what it does** and **example things you can say**.
+
+### **2.1 Song, Music & Vocal Generation**
+
+#### **2.1.1 AI Song Generator (lyrics → full song with vocals)**
+
+**What it does:** Turns your lyrics (or prompts that include lyrics) into a full song with vocals.
+
+**Things you can say:**
+
+* “Turn these lyrics into a pop song with female vocals in 120 BPM, about 3 minutes long.”  
+* “Make a dark synthwave song from these lyrics. Keep the chorus big and atmospheric.”  
+* “Use my lyrics and generate a rock ballad with a long guitar solo at the end.”  
+* “Generate a Hindi pop song from this verse and chorus, keep it radio-friendly and under 3 minutes.  
+* “Make a duet version of these lyrics: one male, one female voice, trading lines in the verses.”
+
+You can combine with other constraints:
+
+* “Use my DNA model for the production style, but keep the vocals generic.”  
+* “Render a quick streaming preview so I can listen while we edit.”
+
+#### **2.1.2 AI Music Generator (text → music, mostly instrumental)**
+
+**What it does:** Generates music from a text description (instrumental or minimal vocals).
+
+**Things you can say:**
+
+* “Create a 2-minute ambient synth track, 90 BPM, for a sci-fi game menu.”  
+* “Make a high-energy EDM drop in G minor, 128 BPM.”  
+* “Generate a chill lo-fi beat with vinyl crackle, slow tempo, for studying.”  
+* “Give me a cinematic orchestral build-up that resolves after 30 seconds.”  
+* “Create a soft piano \+ strings background loop for meditation, around 1 minute and loopable.”
+
+#### **2.1.3 AI Lyrics Writer**
+
+**What it does:** Writes lyrics or rewrites/extends existing lyrics.
+
+**Things you can say:**
+
+* “Write a verse and chorus for a trap song about the football World Cup in Spanish.”  
+* “Extend these lyrics with a second verse and a bridge, same rhyme scheme.”  
+* “Rewrite this chorus to be more uplifting but keep the same number of syllables.”  
+* “Turn this English verse into Hindi, preserving rhyme and rhythm as much as possible.”  
+* “Give me 10 alternative chorus ideas for this theme: heartbreak but self-empowered.”
+
+You’ll often combine this with **AI Singing Generator** or **Inpainting** to get the audio.
+
+#### **2.1.4 AI Singing Generator**
+
+**What it does:** Takes lyrics (or generated text) and creates realistic singing/spoken vocals.
+
+**Things you can say:**
+
+* “Sing these lyrics in a soft female pop voice, mid-range, no ad-libs.”  
+* “Generate a rap delivery of these lines in Spanish, keep it tight and rhythmic.”  
+* “Resing just the chorus in a more powerful belting style.”  
+* “Make a spoken-word version of this poem over a subtle pad.”  
+* “Generate backing harmonies for this chorus: one above, one below the lead.”
+
+Often used together with **Stem Separator**, **Voice Swap**, **Inpainting**, and **Section Analysis**.
+
+#### **2.1.5 Melody to Song**
+
+**What it does:** Turns a melody (hummed, sung, or played) into a full musical arrangement.
+
+**Things you can say:**
+
+* “Here’s me humming a melody—turn this into a full synthwave track with drums and bass.”  
+* “Use this whistled melody as the main hook of a funk song.”  
+* “Take this melody and build a Bollywood-style orchestration around it.”  
+* “Turn this melody into a sad piano ballad with minimal percussion.”
+
+You’ll first record or upload the melody.
+
+#### **2.1.6 MIDI to Song**
+
+**What it does:** Uses a MIDI file (chords, melody, progression) and generates a full song.
+
+**Things you can say:**
+
+* “Here’s a MIDI chord progression. Turn it into a deep house track, 122 BPM, with a strong bassline.”  
+* “Use this MIDI melody as the lead for a trap beat.”  
+* “Take these chords and make a gospel-inspired arrangement with choir and organ.”  
+* “Turn this MIDI into a cinematic trailer cue with big drums and strings.”
+
+#### **2.1.7 DNA: Generate & Build**
+
+**What it does:** Uses your DNA models (trained on your songs) to generate in your own style; or builds new DNA from your catalog.
+
+**Things you can say:**
+
+* “Generate 10 song ideas in my ‘My DNA’ style, each around 1 minute.”  
+* “Make a new track using my ‘Lo-fi DNA’ but slower, around 85 BPM.”  
+* “Train a new DNA model from these 15 tracks I’m uploading called ‘New Album DNA’.”  
+* “Use my DNA model but make the drums more acoustic and less electronic.”  
+* “Generate only instrumentals in my DNA style, no vocals.”
+
+You’ll combine with AI Music / Song Generator when specifying more details.
+
+#### **2.1.8 Model Selection**
+
+**What it does:** Agent One uses the newest Soundverse version your plan includes. You can ask for a different one your plan allows.
+
+**Things you can say:**
+
+* "Make this with Soundverse v8 instead."
+* "Regenerate this with the same model you used earlier."
+* "Write and sing the lyrics in Hindi."
+
+### **2.2 Music Modification, Editing & Analysis**
+
+#### **2.2.1 Stem Separator**
+
+**What it does:** Splits a mixed song into stems: 2 stems (vocals and music), 6 stems (vocals, drums, bass, guitar, piano and other), or every part with a MIDI file for each (Creator and above).
+
+**Things you can say:**
+
+* “Split this track into stems: vocals, drums, bass, other instruments.”  
+* “Isolate the vocals so we can replace or edit them.”  
+* “Separate the guitar track so we can add effects only to the guitar.”  
+* “Give me a version with vocals removed (instrumental).”  
+* “Give me a version with only drums and bass.”
+
+#### **2.2.2 Extend Music**
+
+**What it does:** Extends a track while keeping style and motifs consistent.
+
+**Things you can say:**
+
+* “Extend this song from 2 minutes to 3:30.”  
+* “Add a longer intro build-up before the beat drops.”  
+* “Give me a 30-second outro that feels like a fade-out.”  
+* “Loop this synth section for another 16 bars before the chorus.”  
+* “Turn this 15-second idea into a full-length 2-minute track.”
+
+#### **2.2.3 Inpainting (Song & Instrumental)**
+
+**What it does:** Rewrites selected parts of a track, keeping the rest intact.
+
+**Things you can say:**
+
+* “Rewrite just the second half of this verse; keep the rest of the song as-is.”  
+* “Give me 3 alternate versions of this chorus melody.”  
+* “Fix this off-key vocal phrase between 0:52 and 0:58.”  
+* “Replace the drop with a more minimal version, but keep the build the same.”  
+* “Change the chord progression in the bridge but leave the vocals unchanged.”
+
+You’ll usually specify **time ranges or sections** (e.g., “second verse”, “first chorus”).
+
+#### **2.2.4 Section Analysis**
+
+**What it does:** Detects structural sections like intro, verse, chorus, bridge, drop, etc.
+
+**Things you can say:**
+
+* “Analyze this track and show me the sections: intro, verse, chorus, bridge, outro.”  
+* “Identify all the choruses so we can edit them.”  
+* “Tell me where the drops are in this track.”  
+* “Mark the sections where vocals are present vs instrumental only.”  
+* “Show me which part could work as a loop for TikTok or Reels.”
+
+Section Analysis is often Step 1 for many edits.
+
+#### **2.2.5 Key & Tempo Detection / Change**
+
+**What it does:** Detects BPM & key, and changes tempo and/or pitch.
+
+**Things you can say:**
+
+* “What is the BPM and key of this track?”  
+* “Increase the tempo by 10% but keep the pitch the same.”  
+* “Change the BPM from 100 to 120.”  
+* “Shift the key up by 2 semitones.”  
+* “Move this song from C minor to E♭ minor.”  
+* “Match the tempo and key of this song to that reference track.”
+
+You can also chain instructions:
+
+* “Find the BPM and key of this track, then generate an instrumental in the same BPM and key.”
+
+#### **2.2.6 Effects Engine (Compressor, Reverb, EQ, etc.)**
+
+**AvailableEffects:**
+
+`[`  
+  `"compressor",`  
+  `"limiter",`  
+  `"gain",`  
+  `"high_pass",`  
+  `"low_pass",`  
+  `"peak_eq",`  
+  `"high_shelf",`  
+  `"low_shelf",`  
+  `"reverb",`  
+  `"delay",`  
+  `"chorus",`  
+  `"phaser",`  
+  `"distortion",`  
+  `"noise_gate"`  
+`]`
+
+**Things you can say:**
+
+* “Add a bit of reverb to the lead vocal.”  
+* “Make the whole mix slightly louder, around \+1 dB.”  
+* “Use a high-pass filter on the vocals at 100 Hz to remove rumble.”  
+* “Warm up the master with a gentle low-shelf boost around 200 Hz.”  
+* “Make the track sound ‘underwater’.”  
+   → Agent might apply **low-pass**, **reverb**, maybe **chorus**  
+* “Make it sound ‘spacey’ and wide.”  
+   → Agent uses **reverb**, **delay**, **chorus/phaser**.  
+* “Add gentle compression to glue the mix together.”  
+* “Put a limiter on the master so it doesn’t clip.”  
+* “Add some distortion to the guitar to make it more aggressive.”  
+* “Open up the high end of the hi-hats with a high-shelf boost.”
+
+You can then refine with context:
+
+* “Increase the reverb just a little more on the chorus vocals.”  
+* “Undo the distortion but keep the EQ changes.”
+
+#### **2.2.7 Merge Audio (Concatenate)**
+
+**What it does:** Puts clips/tracks one after another.
+
+**Things you can say:**
+
+* “Place this new chorus after the existing one.”  
+* “Join these three ideas into one track: first A, then B, then C.”  
+* “Attach this outro after the main song.”  
+* “After 1 minute, append this instrumental as an extended outro.”
+
+#### **2.2.8 Audio Layering (Stacking / Mixing)**
+
+**What it does:** Stacks tracks on top of each other.
+
+**Things you can say:**
+
+* “Layer this vocal take on top of the main vocal for double-tracking.”  
+* “Add these new backing vocals under the chorus.”  
+* “Put this beat under the acapella we extracted.”  
+* “Blend this pad subtly behind the verses only.”
+
+### **2.3 Controlled Generation Tools**
+
+#### **2.3.1 Voice Swap**
+
+**What it does:** Changes one vocal performance into another voice style.
+
+**Things you can say:**
+
+* “Replace this singer’s voice with my voice model.”  
+* “Turn this male vocal into a female vocal with a softer tone.”  
+* “Swap the verse vocals into a gritty rock voice, but keep the chorus as it is.”  
+* “Use my ‘Creator Voice 01’ for all the leads, and keep backups generic.”
+
+Usually combined with **Stem Separator** and **Section Analysis**.
+
+#### **2.3.2 Voice to Instrument**
+
+**What it does:** Converts a vocal performance into an instrument (e.g., sitar, drums, bansuri, guitar).
+
+**Things you can say:**
+
+* “Turn this hummed melody into a sitar line.”  
+* “Convert this sung hook into an electric guitar riff.”  
+* “Use this vocal rhythm to drive a drum pattern.”  
+* “Turn this vocal line into a bansuri melody layered over the mix.”
+
+#### **2.3.3 Similar Music Generator**
+
+**What it does:** Generates music in the style of a reference track (usually instrumental / production focus).
+
+**Things you can say:**
+
+* “Generate a new synthwave track in the style of this reference track.”  
+* “Make a similar lo-fi beat but with a different melody.”  
+* “Create a techno track inspired by this YouTube link, but don’t copy the chords.”  
+* “Generate 10 background music variations in the style of this game soundtrack.”
+
+You’ll typically supply **reference audio** via upload or YouTube URL extractor.
+
+#### **2.3.4 Similar Song Generator**
+
+**What it does:** Creates full songs (structure, vibe) in a similar style to a reference.
+
+**Things you can say:**
+
+* “Create a song in a similar style to this track, but with new melodies and chord progressions.”  
+* “Give me 5 variations inspired by this reference but slower and more mellow.”  
+* “Make a similar Bollywood song but in Punjabi instead of Hindi.”  
+* “Generate 3 similar songs for this reference that I can use as demos.”
+
+### **2.4 System-Level Tools**
+
+#### **2.4.1 Web Search API**
+
+**What it does:** Fetches up-to-date info from the web.
+
+**Things you can say:**
+
+* “Show me the current trending songs in the world.”  
+* “What are the top Afrobeats tracks this month?”  
+* “Find popular synthwave tracks released this year.”  
+* “What’s trending in Latin trap right now?”
+
+Agent can then use those references to guide style for generation.
+
+#### **2.4.2 YouTube URL Extractor**
+
+**What it does:** Takes a YouTube URL and extracts audio as reference.
+
+**Things you can say:**
+
+* “Use this YouTube song as a reference for vibe: \[paste URL\].”  
+* “Extract the audio from this link and make a similar instrumental.”  
+* “Take the structure of this song and suggest a similar arrangement for my track.”
+
+#### **2.4.3 Recording, Upload, Library Selection**
+
+**What it does:** Gets audio into the system.
+
+**Things you can say:**
+
+* “Record my voice, I’ll sing a hook.”  
+* “Use the file I just uploaded as the main track.”  
+* “Open my library and use the song ‘demo\_05’ as reference.”  
+* “Record 20 seconds of humming; then turn it into a song.”
+
