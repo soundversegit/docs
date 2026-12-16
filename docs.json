@@ -156,6 +156,10 @@
     {
       "source": "/api_documentation",
       "destination": "/enterprise-api/faqs"
+    },
+    {
+      "source": "/create/dna-help-center",
+      "destination": "/create/dna/overview"
     }
   ],
   "navigation": {
@@ -163,7 +167,8 @@
       {
         "group": "Get Started",
         "pages": [
-          "introduction"
+          "introduction",
+          "troubleshooting"
         ]
       },
       {
@@ -178,13 +183,136 @@
       {
         "group": "Creating with Soundverse",
         "pages": [
-          "create/agent",
+          {
+            "group": "Agent One",
+            "pages": [
+              "create/agent",
+              "create/agent-commands",
+              "create/agent-workflows"
+            ]
+          },
           "create/ai-studio",
-          "create/ai-tools",
+          {
+            "group": "AI Tools",
+            "pages": [
+              "create/ai-tools",
+              "which-tool",
+              {
+                "group": "Create music and vocals",
+                "pages": [
+                  "create/tools/lyric-video-generator",
+                  "create/tools/ai-song-generator",
+                  "create/tools/ai-music-generator",
+                  "create/tools/ai-singing-generator",
+                  "create/tools/ai-lyrics-writer",
+                  "create/tools/melody-to-song-generator",
+                  "create/tools/midi-to-song-generator",
+                  "create/tools/voice-clone"
+                ]
+              },
+              {
+                "group": "Create speech, sound and visuals",
+                "pages": [
+                  "create/tools/music-video-storyteller",
+                  "create/tools/audio-to-js",
+                  "create/tools/ai-speech-generator",
+                  "create/tools/ai-sound-effects-generator",
+                  "create/tools/ai-image-generator",
+                  "create/tools/ai-video-generator",
+                  "create/tools/ai-music-video-generator",
+                  "create/tools/multi-scene-video-builder",
+                  "create/tools/ai-lip-sync",
+                  "create/tools/video-to-sound-effects",
+                  "create/tools/video-to-audio"
+                ]
+              },
+              {
+                "group": "Make something like a reference",
+                "pages": [
+                  "create/tools/similar-song-generator",
+                  "create/tools/similar-music-generator",
+                  "create/tools/similar-singing-generator",
+                  "create/tools/ai-remix"
+                ]
+              },
+              {
+                "group": "Edit",
+                "pages": [
+                  "create/tools/ai-vocal-producer",
+                  "create/tools/ai-humanizer",
+                  "create/tools/ai-vocal-cleaner",
+                  "create/tools/ai-autotune",
+                  "create/tools/ai-vocal-quantizer",
+                  "create/tools/ai-vocal-effects",
+                  "create/tools/extend-music",
+                  "create/tools/inpainting",
+                  "create/tools/stem-separator",
+                  "create/tools/ai-stem-generator",
+                  "create/tools/voice-swap",
+                  "create/tools/voice-to-instrument",
+                  "create/tools/apply-effect",
+                  "create/tools/translate-lyrics",
+                  "create/tools/audio-to-midi",
+                  "create/tools/media-converter"
+                ]
+              },
+              {
+                "group": "Analyze",
+                "pages": [
+                  "create/tools/section-analysis",
+                  "create/tools/tempo-detection",
+                  "create/tools/audio-transcription",
+                  "create/tools/audio-to-prompt",
+                  "create/tools/ai-video-describer",
+                  "create/tools/copyright-checker",
+                  "create/tools/web-search"
+                ]
+              },
+              {
+                "group": "Artist DNA",
+                "pages": [
+                  "create/tools/train-instrument-model",
+                  "create/tools/train-artist-model",
+                  "create/tools/train-voice-model"
+                ]
+              },
+              {
+                "group": "Release and promote",
+                "pages": [
+                  "create/tools/music-release-planner",
+                  "create/tools/music-caption-generator",
+                  "create/tools/music-release-visuals",
+                  "create/tools/playlist-pitch-generator",
+                  "create/tools/music-business-agent"
+                ]
+              },
+              {
+                "group": "Learn",
+                "pages": [
+                  "create/tools/ai-music-teacher",
+                  "create/tools/onboarding-agent"
+                ]
+              }
+            ]
+          },
           "create/models",
           "create/dj-one",
-          "create/dna-faqs",
-          "create/dna-help-center",
+          {
+            "group": "Artist DNA",
+            "pages": [
+              "create/dna/overview",
+              "create/dna/prepare",
+              "create/dna/full-production",
+              "create/dna/use-a-dna",
+              "create/dna/voice-dna",
+              "create/dna/visibility",
+              "create/dna/earn",
+              "create/dna/troubleshooting",
+              "create/dna/playbooks",
+              "create/dna/glossary",
+              "create/dna-faqs"
+            ]
+          },
           {
             "group": "Soundverse AI VST",
             "pages": [
@@ -209,7 +337,10 @@
         "group": "Exploring Soundverse",
         "pages": [
           "explore/explore",
-          "explore/my-library"
+          "explore/my-library",
+          "explore/playlists",
+          "explore/sparks",
+          "explore/plugin-store"
         ]
       },
       {
@@ -217,6 +348,7 @@
         "pages": [
           "account/plans-and-pricing",
           "account/tokens",
+          "account/rewards",
           "account/downloads",
           "account/student-discount"
         ]

@@ -1,0 +1,64 @@
+---
+title: 'AI Video Generator'
+description: 'Turn a prompt, an image or an existing clip into a short video, with several video models in one panel.'
+---
+
+AI Video Generator makes a short video clip from a description. You can also start or end on images you choose, guide it with reference media, or describe a change to a clip you already have.
+
+**Example:** "A vintage car drives along an empty coastal road at golden hour, slow drone shot following from behind, warm film look" makes a 6-second, 720p, 16:9 clip with the default model.
+
+## Before you start
+
+- **Plan:** Creator and above.
+- **Cost:** charged per second of video. It depends on the model, length, resolution and whether audio is generated. The panel shows the estimate before you generate.
+
+| Example clip | Tokens |
+| --- | --- |
+| 5 seconds, Seedance 2.0 at 720p (the default model) | 3,000 |
+| 5 seconds, Seedance 2.5 at 720p | 2,775 |
+| 8 seconds, Veo 3.1 with audio | 3,840 |
+| 8 seconds, Veo 3.1 Lite at 720p | 480 |
+| 5 seconds, Gemini Omni Flash | 600 |
+
+Seedance 2.0 needs 1,600 tokens a second free when it starts; the unused part is returned.
+
+## Make a video
+
+1. Click **AI Tools** in the left sidebar and choose **AI Video Generator**.
+2. Pick a **Model**.
+3. Describe the scene, subject, motion, camera and mood in **Prompt**. Click **Enhance** to build out a short idea.
+4. Optionally turn on **Use media as reference** and add reference images, video or audio, or turn on **Use first / last frame** to start and end on images you pick.
+5. Set the duration, resolution, aspect ratio and audio that the model offers.
+6. Click **Generate in Chat**.
+
+<Frame>
+  <img src="/images/tools/ai-video-generator-panel.webp" alt="AI Video Generator with Seedance 2.0 and a prompt for a drone shot of a car on a coastal road" width="360" />
+</Frame>
+
+## Options
+
+| Option | What it does |
+| --- | --- |
+| Model | Seedance 2.0 (default), Seedance 2.5, Veo 3.1, Veo 3.1 Lite or Gemini Omni Flash. Each has its own lengths, shapes and look. |
+| Use media as reference | Guide the clip with images, a video or audio from your Library. |
+| Use first / last frame | Start the clip on one image and, optionally, end on another. |
+| Duration | 3 to 30 seconds depending on the model. Seedance 2.0 makes 4 to 15 seconds. |
+| Resolution | 480p, 720p or 1080p, depending on the model. |
+| Aspect ratio | Seedance 2.0 offers 16:9, 9:16, 1:1, 4:3, 3:4 and 21:9; some models only 16:9 or 9:16. |
+
+## What you get
+
+The clip renders in your chat, where you can play it, go full screen and download it. It's also saved under **Videos** in your Library. Rendering can take several minutes; you can leave the chat open and come back.
+
+## Tips
+
+- Write the shot, not just the subject: camera move, light and pace.
+- First and last frames give you the most control over where the clip starts and ends.
+- For a longer piece, [Multi-Scene Video Builder](https://www.soundverse.ai/features/multi-scene-video-builder) joins up to 10 scenes into one video.
+- To make visuals for a finished song, use [AI Music Video Generator](https://www.soundverse.ai/features/ai-music-video-generator).
+
+## If something goes wrong
+
+- **The model you want is locked:** video needs Creator or above.
+- **Not enough tokens to start:** Seedance 2.0 needs its per-second hold free before it starts. Pick a shorter clip or a lighter model.
+- **It's taking a long time:** video renders can take many minutes at busy times. The clip appears in the chat when it's done.

@@ -1,0 +1,52 @@
+---
+title: 'Video to SFX'
+description: 'Pick a video and get sound effects that match what happens on screen, timed to the picture.'
+---
+
+Video to SFX is Soundverse's video to sound effects tool: pick a video and it generates effects that match the action on screen. It's for filmmakers, editors, animation and game teams, and creators making Reels, Shorts and ads who need footsteps, doors, engines and impacts without searching a sound library. Get one clip per detected sound, placed at its moment, or a full sound-effects bed in up to four takes.
+
+## Before you start
+
+- **Plan:** Creator and above.
+- **Cost:** the panel shows the estimated cost before you run it.
+
+| Run | Tokens |
+| --- | --- |
+| 10-second video, 1 take | 350 (35 a second per take) |
+| 10-second video, 1 take, model v2 | 525 (52.5 a second per take) |
+
+## How to use it
+
+1. **Pick your video.** Open Video to SFX from the Create tools in AI Tools and select an MP4, WebM or MOV video from your Library, or choose Generate SFX from Video on a Library video.
+2. **Set the range.** Set Start and End to the part you want scored. One run covers up to 300 seconds, and the panel tells you what a longer video leaves out.
+3. **Choose Magic or Standard.** Magic finds each sound and makes one clip per sound at its moment. Standard makes a full effects bed in up to 4 takes, with an optional prompt and Keep dialogue.
+4. **Click Generate in Chat.** Agent One runs Video to SFX and returns the sound-effect audio files in your chat, separate from your video, so you can place them in your edit.
+
+**Also in the panel:** a **Model** picker and **Takes per sound**. The panel shows the total cost, which grows with the number of takes.
+
+<Frame>
+  <img src="/images/tools/video-to-sound-effects-panel.webp" alt="The Video to SFX panel" width="360" />
+</Frame>
+
+## Questions
+
+<AccordionGroup>
+  <Accordion title="How many tokens does Video to SFX use?">
+    In Standard mode, Video to SFX is priced by the second: about 35 tokens per second of video for each take, so a 10-second clip with one take is about 350 tokens, and Keep dialogue adds about 28 a second. The newer v2 model in the Model menu costs about 52.5 a second per take, with Keep dialogue included. Magic is priced by the sounds it finds, and finding them uses no tokens. Runs from the chat also add Agent One's own charge.
+  </Accordion>
+  <Accordion title="How good are the sound effects from Video to SFX?">
+    Video to SFX matches effects to what it sees, so clear on-screen action, such as footsteps, doors, engines and impacts, gives it the most to work with. Standard makes up to 4 takes of a full effects bed, so you can compare them and keep the one that fits, and Magic makes one clip per detected sound. If Magic finds no distinct sounds in part of a video, Soundverse suggests Standard instead.
+  </Accordion>
+  <Accordion title="Can I use the sound effects commercially?">
+    Video to SFX needs a paid plan, and paid plans add a commercial license; the Pricing page lists what each plan covers. On the Free plan, what you make is for personal use. You need the rights to anything you upload, including the video you score and any dialogue you keep in the mix.
+  </Accordion>
+  <Accordion title="Where does Video to SFX fall short?">
+    Video to SFX scores at most 300 seconds per run and returns sound-effect audio, not a finished video with the effects mixed in. Magic can find no distinct sounds in part of a video; Soundverse then suggests Standard. It doesn't write music or dialogue either: for a full score, use Describe and Generate Audio in AI Studio.
+  </Accordion>
+  <Accordion title="How do I add sound effects to a video with AI?">
+    Open Video to SFX in Soundverse, select your video from your Library, set Start and End, choose Magic or Standard, and click Generate in Chat. In AI Studio, right-click a video clip, open AI Tools and choose Generate SFX from Video; after a detect step that uses no tokens, you confirm the sounds and the price, and each effect lands on a track under your video.
+  </Accordion>
+  <Accordion title="What videos does Video to SFX accept, and how long can they be?">
+    Video to SFX takes MP4, WebM or MOV video from your Soundverse Library, up to 1 GB. Each run scores up to 300 seconds, which you set with Start and End.
+  </Accordion>
+</AccordionGroup>

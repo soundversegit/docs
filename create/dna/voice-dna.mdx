@@ -1,0 +1,301 @@
+---
+title: 'Voice DNA'
+description: 'Create a DNA of a singing voice.'
+---
+
+## Overview
+
+Voice DNA is a dedicated training flow for one person's voice.
+
+It has five current steps:
+
+1. Voice Profile
+
+2. Upload Recordings
+
+3. Settings
+
+4. DNA Quality
+
+5. Finalize
+
+The Start Training control is on DNA Quality.
+
+Finalize then displays the training state.
+
+## Voice source requirements
+
+Use solo-vocal recordings.
+
+Aim for at least 10 minutes of clean voice audio.
+
+Use one speaker or singer only.
+
+Avoid background music and heavy effects.
+
+The cleaner and more representative the source material is, the clearer the training intent.
+
+## Voice consent requirement
+
+The current Voice DNA form requires a consent checkbox.
+
+The checkbox confirms that the voice is yours or that you have the singer's consent to clone it.
+
+The upload step cannot validate without that confirmation.
+
+Do not bypass or misrepresent the consent requirement.
+
+## Step 1: Voice Profile
+
+The Voice Profile area includes:
+
+- Creator Name
+
+- Description
+
+- Tags
+
+- Cover image upload
+
+- Avatar selection
+
+The current description field is limited to 300 characters.
+
+<img
+  src="/images/create/dna/11-voice-profile.png"
+  alt="Voice DNA Voice Profile step with the five-step rail and profile fields"
+/>
+
+## Voice profile naming
+
+Use a name that lets you identify the voice model later.
+
+The training flow generates a model name based on the profile context and the next voice-model number.
+
+You do not need to manually invent an internal numbered model name.
+
+## Existing and primary profile context
+
+The Voice DNA UI has a profile step.
+
+In the current primary mode, the voice model is added to the canonical primary DNA.
+
+Existing DNA content stays unchanged.
+
+Follow the profile context shown in the product when you start the flow.
+
+## Step 2: Upload Recordings
+
+Use Upload Recordings to add voice material.
+
+The form requires at least one recording.
+
+The product guidance says to aim for at least 10 minutes of clean solo-vocal audio.
+
+The two points are different:
+
+- One recording satisfies the basic form requirement
+
+- A useful voice dataset should follow the guidance
+
+<img
+  src="/images/create/dna/12-voice-upload-recordings.png"
+  alt="Voice DNA Upload Recordings step with a selected audio file, recording controls, consent confirmation, and upload progress"
+/>
+
+## Voice accepted formats
+
+The current Voice DNA file input accepts:
+
+- .mp3
+
+- .wav
+
+- .aac
+
+- .ogg
+
+- .flac
+
+- .m4a
+
+It also accepts browser-recognized audio input.
+
+## Add existing audio files
+
+Use the Select audio files action or drag files into the upload area.
+
+The product supports adding more files before training.
+
+Use source recordings you can keep available until upload has completed.
+
+## Record in the product
+
+The Voice DNA upload area includes a Record action.
+
+It can be used when the device and browser permit recording.
+
+Microphone permissions, device selection, and browser behavior remain device-specific.
+
+Review the resulting audio before using it as training material.
+
+## Upload status
+
+The Voice DNA uploader reports progress and status.
+
+It can report that recordings are being packaged.
+
+It can report a successful upload when recordings are ready.
+
+If it reports an upload error, read the error text and retry only after checking the files and consent.
+
+## Consent before moving forward
+
+The Voice DNA upload step validates two required conditions:
+
+- At least one recording is selected
+
+- The consent checkbox is selected
+
+If either condition is missing, the flow directs you to fix it before training.
+
+## Step 3: Voice Settings
+
+The current Voice DNA Settings step asks who can use the voice once it is trained.
+
+It presents private and public visibility options.
+
+Use the visibility value shown in this form.
+
+Do not assume that the Full Production Personal option appears in the Voice DNA form.
+
+<img
+  src="/images/create/dna/13-voice-settings.png"
+  alt="Voice DNA Settings step showing private and public visibility choices"
+/>
+
+## Step 4: DNA Quality
+
+DNA Quality is the Voice DNA configuration step.
+
+It uses epoch count rather than the Full Production sensitivity slider.
+
+The current range is 10 through 350 epochs.
+
+The default is 180 epochs.
+
+<img
+  src="/images/create/dna/14-voice-dna-quality.png"
+  alt="Voice DNA Quality step with the epochs slider, duration and token estimate, and Start Training button"
+/>
+
+## Voice quality labels
+
+The current UI labels the quality range as:
+
+- Fast at 10 epochs
+
+- Balanced at about 180 epochs
+
+- Studio at 350 epochs
+
+It describes 40 to 200 epochs as typical.
+
+## What higher Voice quality means
+
+The current UI describes more epochs as seeking a higher-fidelity clone while taking longer to train.
+
+Higher is not automatically better for every recording set.
+
+Use the balanced default when you do not have a source-specific reason to choose another value.
+
+## Estimates in the Voice quality panel
+
+The quality panel displays an estimated duration and token cost for the chosen epoch value.
+
+Treat those as UI estimates.
+
+They are not a guarantee of completion time, token availability, or training success.
+
+## Start Voice training
+
+Select Start Training from the DNA Quality step.
+
+The product validates the profile and upload requirements before submitting.
+
+It then moves to Finalize and starts showing the model state.
+
+## Step 5: Voice Finalize
+
+Finalize shows a summary of the Voice DNA.
+
+It displays training progress and status after the request begins.
+
+It provides a View in your profile action when the result is ready to inspect.
+
+## Voice training states
+
+The current Finalize view can show:
+
+- Queued
+
+- Preparing
+
+- Training
+
+- Completed
+
+- Failed
+
+## Queued
+
+Queued means the Voice DNA request is waiting for available training capacity.
+
+The current UI describes this as waiting for a GPU to become available.
+
+Queued is not the same as failure.
+
+## Preparing
+
+Preparing means the system is packaging or processing the voice dataset before reported epoch progress is available.
+
+The UI can show an indeterminate progress state during this phase.
+
+This is not a reliable percentage completion estimate.
+
+<img
+  src="/images/create/dna/15-voice-dna-preparing.png"
+  alt="Voice DNA Finalize screen showing the Preparing training state"
+/>
+
+## Training
+
+When epochs are reported, the Finalize view shows training progress by current epoch and total epoch count.
+
+The percentage is tied to that reported epoch progress.
+
+Do not compare it directly to a guaranteed wall-clock completion time.
+
+## Completed
+
+Completed means the voice model reports completion.
+
+The UI changes the status to say that the voice is ready.
+
+Use View in your profile or My DNA to inspect the result.
+
+## Failed
+
+Failed means the current training result reported failure.
+
+The UI reports the failure and directs the flow back to DNA Quality so you can try again.
+
+Before retrying, review the source audio, consent, selected quality, and visible error text.
+
+## Close the Voice DNA window
+
+The current UI states that Voice DNA training continues if you close the window.
+
+The result should appear under the profile's Voice DNAs when it is ready.
+
+Return later to inspect the product state rather than keeping the window open only to watch progress.

@@ -1,0 +1,381 @@
+---
+title: 'DNA troubleshooting'
+description: 'Fix common DNA problems, and what to send support.'
+---
+
+## Full Production upload does not start
+
+Check that you selected at least one file.
+
+Check that each file is an accepted audio format.
+
+Check the ownership-and-authority confirmation.
+
+Read any visible error message before retrying.
+
+## Full Production upload stopped partway
+
+Keep the same source files available.
+
+Retry through the product.
+
+The current uploader can reuse a valid upload session and confirmed chunks.
+
+If the session cannot be resumed, the product can create a new session.
+
+## Process DNA is unavailable
+
+Check whether the upload has completed.
+
+Check whether the selected audio is ready to process.
+
+Check whether a previous processing run is still active.
+
+The current flow intentionally blocks duplicate starts while processing is already running.
+
+## I expected a new primary DNA but do not see one
+
+The current Full Production flow uses one primary DNA per owner.
+
+Look in My DNA for the existing primary profile and its new results.
+
+Do not expect later Full Production uploads to create a second primary profile.
+
+## I do not see a new Full Production model
+
+Check My DNA after processing has had time to complete.
+
+Check whether the current processing run is still active.
+
+Do not rely only on a model-ready email because email delivery is best effort.
+
+Do not assume every catalog must create multiple visible style models.
+
+## I do not see a public DNA in Discover
+
+Check the DNA's visibility.
+
+Check the DNA's moderation status.
+
+For the current Full Production public path, both Public visibility and Approved status are required.
+
+## Voice DNA will not continue from upload
+
+Confirm that you selected at least one recording.
+
+Confirm that the consent checkbox is selected.
+
+Check that the source file is an accepted audio format.
+
+Read the exact visible error before retrying.
+
+## Voice DNA remains Queued
+
+Queued indicates that the product is waiting for training capacity.
+
+It is different from a Failed result.
+
+You can close the training window and return to the profile later to check the model state.
+
+## Voice DNA reports Failed
+
+Read the Finalize status.
+
+Return to DNA Quality as the product directs.
+
+Review the source recordings, consent, quality choice, and visible error.
+
+Retry only after understanding what changed.
+
+## A generation option is missing
+
+Check the selected DNA, model, and track reference.
+
+The controls depend on that context.
+
+Use a supported selection and the controls actually enabled in the product.
+
+
+## Stripe Connect does not open
+
+Read the error displayed by the Earn page.
+
+The connection flow requires a Stripe URL returned by the service.
+
+If it continues to fail, record the time, page, visible error, and whether the account was already connected.
+
+Do not share Stripe credentials or financial information in an ordinary support message.
+
+
+## Part 9: What to send support
+
+## DNA support checklist
+
+Include the following:
+
+- Your Soundverse account email
+
+- Whether the issue is Full Production DNA or Voice DNA
+
+- The exact page or step
+
+- The visible error message
+
+- The approximate time and timezone
+
+- The number of selected files
+
+- The file formats
+
+- Whether the problem is upload, processing, visibility, generation, or Stripe Connect
+
+## Full Production issue checklist
+
+For Full Production DNA, also include:
+
+- Whether the primary DNA already existed
+
+- Whether the upload completed
+
+- The selected sensitivity
+
+- Whether a processing run was already active
+
+- Whether the problem is in My DNA or Discover
+
+## Voice DNA issue checklist
+
+For Voice DNA, also include:
+
+- Whether there was at least one recording
+
+- Whether the consent checkbox was selected
+
+- The selected epoch count
+
+- The reported training state
+
+- Whether the problem occurred before or after Start Training
+
+## Keep secrets private
+
+Do not send:
+
+- Passwords
+
+- Session cookies
+
+- API keys
+
+- Stripe credentials
+
+- Raw private audio
+
+Use a secure support channel if support needs account-specific or private material.
+
+
+## Part 12: Practical scenarios and troubleshooting playbooks
+
+The following scenarios provide a structured first response to common questions.
+
+They are designed to help you gather the right visible information without creating duplicate requests or exposing private data.
+
+## Scenario 1: I am not sure whether to choose Full Production DNA or Voice DNA
+
+Ask whether the source is meant to represent a music catalog or one person's voice.
+
+Choose Full Production DNA for authorized songs, instrumentals, and acapellas that represent a broader musical identity.
+
+Choose Voice DNA for clean solo-vocal recordings of one authorized speaker or singer.
+
+If the answer remains unclear, do not upload yet. Sort the source material into separate catalog and voice groups first.
+
+## Scenario 2: My catalog has very different songs
+
+Review whether the songs still honestly belong to one creator profile or deliberate catalog direction.
+
+If they do, document the variation and use accurate profile copy and tags.
+
+If they do not, start by training with a more focused source set rather than using unrelated files just to increase quantity.
+
+Inspect the current result after processing before deciding whether more authorized material belongs in the same primary DNA.
+
+## Scenario 3: I have a single acapella and do not know where to put it
+
+Check the actual audio.
+
+If it is clean, solo-vocal, authorized, and intended to train one person's voice, it may fit the Voice DNA goal.
+
+If it is a catalog asset with layered vocals, effects, or broader song context, it may fit Full Production DNA instead.
+
+The correct choice is based on the training goal and source content, not the word acapella in the file name.
+
+## Scenario 4: My upload stops midway
+
+Keep the same authorized source files available.
+
+Read the visible error and retry through the product. The current Full Production uploader can reuse a valid session and confirmed chunks when possible.
+
+Do not start a different project, make random duplicate files, or repeatedly click Process DNA before upload readiness is confirmed.
+
+If the issue persists, report the file count, formats, visible error, approximate time, and DNA flow involved.
+
+## Scenario 5: Process DNA is unavailable
+
+Check whether the upload is complete and marked ready.
+
+Check whether a previous Full Production processing run is still active.
+
+The current flow blocks duplicate processing starts intentionally.
+
+If the visible state does not explain the problem, capture the status and error text before contacting support.
+
+## Scenario 6: I expected a new primary DNA after another upload
+
+The current Full Production workflow maintains one primary DNA profile per owner.
+
+Later authorized uploads and processing runs add to that existing primary profile instead of creating a second primary Full Production DNA.
+
+Open My DNA and look for the existing primary profile, its new models, tracks, or processing state.
+
+Do not create duplicate requests merely to obtain a second primary profile.
+
+## Scenario 7: I do not see a new Full Production model
+
+Check whether processing is still active and inspect the primary DNA after it completes.
+
+The product does not promise that every catalog produces multiple new visible style models or references.
+
+Review the actual models and tracks available in My DNA, not just an expected name or notification.
+
+If it remains missing, report the source flow, visible status, approximate time, and non-sensitive upload details.
+
+## Scenario 8: Voice DNA remains Queued
+
+Queued means the current training request is waiting for available capacity.
+
+It is different from a Failed state and does not provide a reliable completion countdown.
+
+You can close the window and return later to check the profile state.
+
+Avoid starting a duplicate request while the original one remains queued.
+
+## Scenario 9: Voice DNA reports Failed
+
+Read the exact visible status and return to the DNA Quality step as the product directs.
+
+Check the source audio, single-voice requirement, consent confirmation, file formats, and selected epoch value.
+
+Make an intentional correction before retrying instead of repeatedly submitting the same failing request.
+
+Include non-sensitive details and the visible error if you need support.
+
+## Scenario 10: A generation control is missing
+
+Check the selected DNA, model, track reference, and output style.
+
+Generation controls are context-aware, so another available selection can show different valid options.
+
+Check that the **Output** (Song, Instrumental or Singing) is the one you want.
+
+Use only the controls enabled for the current selection.
+
+## Scenario 11: My Full Production DNA is not in Discover
+
+Check both visibility and moderation status.
+
+For the current Full Production public-discovery path, the DNA must be Public and Approved.
+
+Pending, Private, Personal, Rejected, and On hold do not meet that condition.
+
+Do not promise a public discovery result until the product shows the required state.
+
+## Scenario 12: Stripe Connect does not open
+
+Read the error displayed by the Earn page.
+
+The connection flow requires a Stripe Connect URL returned by the service and a configuration that matches the current Stripe mode.
+
+Record the approximate time, whether the account was already linked, and the visible error before retrying.
+
+Never paste Stripe credentials, cookies, or secret headers into a support message.
+
+## Scenario 13: A creator has earnings but has not connected Stripe
+
+The protected ledger can record a verified paid DNA export or Fan Support earning before the creator completes Stripe onboarding.
+
+The history can show Pending Stripe connection or Payout setup required.
+
+The creator should use Connect Stripe and complete the current setup and verification requirements.
+
+The balance will not become an immediate bank transfer solely because the account was connected later.
+
+## Scenario 14: A balance is below the payout threshold
+
+Read the current minimum payout threshold shown in Earn. The current default is $50 USD unless the account summary provides a different amount.
+
+Keep tracking verified earnings in the ledger and avoid assuming that a smaller protected balance will be transferred immediately.
+
+The balance also needs to be eligible after protection and the Stripe account needs to be ready.
+
+Use the account's Next payout date and status for current information.
+
+## Scenario 15: Earn says Not scheduled
+
+The balance may still be in payment protection, below the threshold, awaiting Stripe setup, or on an account where automatic payouts are disabled or unavailable.
+
+Read the balance cards, history status, minimum threshold, and Stripe account state together.
+
+Do not attempt to manually move money based on an unscheduled balance.
+
+Use the current product message as the account-specific guide.
+
+## Scenario 16: A payment is refunded or disputed
+
+The corresponding creator earning can move to Payment review or show a reversal.
+
+The current creator balance can decrease as the payment provider's event is reconciled.
+
+This is part of the protected earnings design and is why a payment record is not automatically equivalent to a final bank payout.
+
+Check the affected history row and contact support with non-sensitive details if the adjustment is unclear.
+
+## Scenario 17: Fan Support says the conversation is unavailable
+
+Make sure you are using the actual eligible conversation with the intended recipient.
+
+The product verifies the conversation and recipient relationship rather than accepting an arbitrary person supplied from the browser.
+
+Do not try to support yourself or modify browser data to target a different recipient.
+
+If the conversation is valid but the message continues, record the conversation context, visible error, and approximate time for support.
+
+## Scenario 18: I am testing in sandbox mode
+
+Use only the test Connect and Checkout flow provided by the test environment.
+
+Test funds can validate the Earn ledger and history, but test payouts are disabled and cannot be withdrawn as real money.
+
+Keep test and live accounts, checkout sessions, and expectations separate.
+
+Confirm the visible Stripe mode before interpreting any test outcome.
+
+## Scenario 19: I need to explain DNA to a collaborator
+
+Use plain status language: catalog DNA, voice model, upload ready, processing, training, Pending, Approved, protected earnings, or payout setup required.
+
+Do not promise exact model behavior, public availability, ownership, payout amount, or timing that the product has not confirmed.
+
+Share only information you are authorized to share, especially where source audio and voice consent are involved.
+
+Point collaborators to the appropriate My DNA, Discover, or Earn state rather than a vague claim.
+
+## Scenario 20: I need to contact support
+
+Start with the affected surface: Full Production DNA, Voice DNA, generation, Discover, paid export, Fan Support, Stripe Connect, or Earn.
+
+Include the exact visible error, current status, approximate time and timezone, and non-sensitive context such as the file count or payment source type.
+
+Keep raw private audio, passwords, session cookies, API keys, Stripe credentials, bank details, and full card data out of an ordinary support message.
+
+Use a secure support channel only when the support team explicitly asks for sensitive material.

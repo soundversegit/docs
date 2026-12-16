@@ -1,0 +1,55 @@
+---
+title: 'AI Autotune'
+description: 'Pitch-correct a vocal to its key, from a natural touch-up to the hard-tune effect.'
+---
+
+AI Autotune is Soundverse's pitch correction for a vocal. It detects the key from your instrumental or from the vocal itself, or uses one you pick, and pulls each note toward that key with the strength of the style you choose: Natural, Tight, Hard tune or your own Custom settings. You get the tuned vocal as a new file, with the key it used and how much correction it applied. It's for singers who want a cleaner pitch and artists who want the hard-tune sound.
+
+## Before you start
+
+- **Plan:** every plan, including Free.
+- **Cost:** the panel shows the estimated cost before you run it.
+
+| Run | Tokens |
+| --- | --- |
+| Tune a 3-minute vocal | 63 (21 a minute of vocal) |
+
+## How to use it
+
+1. **Open AI Autotune.** Choose AI Autotune in the Vocal Production section of AI Tools.
+2. **Add the vocal.** Pick a vocal from your Library, upload one or record it in the panel: WAV, MP3, M4A or FLAC, up to 10 minutes. Add the instrumental as the reference to find the key more accurately.
+3. **Set the key and style.** Leave Key on Auto detect, choose Chromatic or pick one of the 24 major and minor keys. Then choose Natural, Tight, Hard tune or Custom.
+4. **Tune and listen.** Click Tune Vocal. The tuned vocal arrives in your chat and is saved to your Library, with the key it used and the average correction per note.
+
+<Frame>
+  <img src="/images/tools/ai-autotune-panel.webp" alt="The AI Autotune panel" width="360" />
+</Frame>
+
+## What you get
+
+<Frame>
+  <img src="/images/tools/ai-autotune-result.webp" alt="An AI Autotune result in the chat" />
+</Frame>
+
+## Questions
+
+<AccordionGroup>
+  <Accordion title="Will AI Autotune sound natural?">
+    On the Natural style it can. Natural corrects at 80% strength, Tight at 90% and Hard tune at 100%, which is the deliberate robotic sound. For the most natural result, keep Natural or use Custom with a lower strength and Adaptive strength on, which eases off on breathy and unvoiced sounds. A correct key matters most, so add the instrumental or pick the key yourself.
+  </Accordion>
+  <Accordion title="Can I use the tuned vocal commercially?">
+    On the Free plan, what you make on Soundverse is for personal use. Paid plans add a commercial license; the Pricing page lists what each plan covers. AI Autotune processes a vocal you bring, so you need the rights to the recording and to any instrumental you add.
+  </Accordion>
+  <Accordion title="What can't AI Autotune do?">
+    It pulls notes toward the key, so it doesn't transpose the vocal, rewrite the melody you sang, change the timing or change whose voice it is. It works on one solo vocal, not a mixed song, so split a song with Stem Separator first. A vocal can be 1 second to 10 minutes long.
+  </Accordion>
+  <Accordion title="What's the difference between Natural, Tight, Hard tune and Custom?">
+    They set how strongly notes are pulled to the key. Natural corrects at 80% for a gentle touch-up, Tight at 90% for a closer hold, and Hard tune at 100%, with smoothing and adaptive strength off, for the snapped effect. Custom lets you set the correction strength yourself and turn Adaptive strength and Smooth transitions on or off.
+  </Accordion>
+  <Accordion title="How does AI Autotune find the key?">
+    On Auto detect it reads the key from the instrumental when you add one, which is more accurate, else from the vocal, and the result says which key it used. If the key can't be read reliably, the tuner works it out itself and the result says so. You can also pick one of the 24 major and minor keys, or Chromatic to pull each note to the nearest semitone.
+  </Accordion>
+  <Accordion title="Does AI Autotune fix timing too?">
+    No. AI Autotune corrects pitch only. To tighten the timing to the beat without changing the pitch, use AI Vocal Quantizer, or use AI Vocal Producer to clean, tune, time and polish a vocal in one run.
+  </Accordion>
+</AccordionGroup>

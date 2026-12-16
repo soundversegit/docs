@@ -1,0 +1,57 @@
+---
+title: 'AI Vocal Quantizer'
+description: 'Tighten a vocal’s timing to the beat, phrase by phrase, without changing its pitch.'
+---
+
+AI Vocal Quantizer is Soundverse's timing correction for a vocal. It finds the tempo, from your instrumental, the vocal or a BPM you type, splits the vocal into phrases at its pauses and moves each phrase toward the nearest line of the beat grid by the strength you choose. The pitch stays the same, the stretch stays small, and the result keeps the vocal's length, so it still lines up with your instrumental. It's for vocalists and producers whose takes drift from the beat.
+
+## Before you start
+
+- **Plan:** every plan, including Free.
+- **Cost:** the panel shows the estimated cost before you run it.
+
+| Run | Tokens |
+| --- | --- |
+| Quantize a 3-minute vocal | 6 (2 a minute of vocal) |
+
+## How to use it
+
+1. **Open AI Vocal Quantizer.** Choose AI Vocal Quantizer in the Vocal Production section of AI Tools.
+2. **Add the vocal and the beat.** Pick a vocal from your Library, upload one or record it in the panel: WAV, MP3, M4A or FLAC, up to 10 minutes. Add the instrumental as the reference to find the tempo and the beat grid.
+3. **Set the grid.** Leave Auto-detect tempo on or type the tempo, from 60 to 200 BPM. Pick a grid of 1/4, 1/8, 1/16 or 1/32 notes and a Quantize strength, 50% by default.
+4. **Quantize and listen.** Click Quantize Vocal. The tightened vocal arrives in your chat and is saved to your Library, with the tempo used, the phrases found and the largest correction.
+
+**Also in the panel:** **Preserve formants** keeps the voice sounding natural when timing changes.
+
+<Frame>
+  <img src="/images/tools/ai-vocal-quantizer-panel.webp" alt="The AI Vocal Quantizer panel" width="360" />
+</Frame>
+
+## What you get
+
+<Frame>
+  <img src="/images/tools/ai-vocal-quantizer-result.webp" alt="An AI Vocal Quantizer result in the chat" />
+</Frame>
+
+## Questions
+
+<AccordionGroup>
+  <Accordion title="Will a quantized vocal sound robotic?">
+    Not at moderate strength. Each phrase moves toward the grid by the strength you set: 0% leaves the timing as sung and 100% snaps it hard, which can sound robotic. Vocals usually sound best between 30% and 60%. The stretch between phrases stays between 0.94× and 1.08× of the original speed, and Preserve formants keeps the voice natural where it's stretched.
+  </Accordion>
+  <Accordion title="Can I use the quantized vocal commercially?">
+    On the Free plan, what you make on Soundverse is for personal use. Paid plans add a commercial license; the Pricing page lists what each plan covers. AI Vocal Quantizer processes a vocal you bring, so you need the rights to the recording and to any instrumental you add.
+  </Accordion>
+  <Accordion title="What can't AI Vocal Quantizer do?">
+    It moves whole phrases, not single notes, and it doesn't change the pitch or the song's tempo, so it isn't a way to speed a track up or slow it down. It needs a tempo: if none can be detected and you haven't set one, the run stops and asks you to set the BPM or add the instrumental. It works on one solo vocal, 1 second to 10 minutes long.
+  </Accordion>
+  <Accordion title="Which grid should I pick?">
+    1/16 notes is the default. A coarser grid, 1/8 or 1/4, gives each phrase fewer places to land, on bigger beats, and 1/32 gives it more, closer together. The grid follows the tempo, so set the tempo correctly or add the instrumental.
+  </Accordion>
+  <Accordion title="How does AI Vocal Quantizer split a vocal into phrases?">
+    Each phrase moves as a whole toward its nearest grid line. That keeps the words of a phrase together. The result says how many phrases it found, the tempo it used and the largest correction it made.
+  </Accordion>
+  <Accordion title="Does AI Vocal Quantizer fix pitch too?">
+    No. AI Vocal Quantizer changes timing only. To correct the pitch, use AI Autotune, or use AI Vocal Producer to clean, tune, time and polish a vocal in one run.
+  </Accordion>
+</AccordionGroup>

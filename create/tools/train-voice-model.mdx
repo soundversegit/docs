@@ -1,0 +1,49 @@
+---
+title: 'Train Voice Model'
+description: 'Train a detailed voice model on 10+ minutes of your recordings, then use it in Voice Swap.'
+---
+
+Train Voice Model lets you train a voice model on at least 10 minutes of your own singing or speaking. It is for singers and creators who want a detailed model of their voice, not a quick sketch. You pick the training quality and visibility, training runs in the background and takes hours, and the finished model works in Voice Swap.
+
+## Before you start
+
+- **Plan:** Creator and above.
+- **Cost:** the panel shows the estimated cost before you run it.
+
+| Run | Tokens |
+| --- | --- |
+| Train at 180 epochs (the default) | 5,700 (30 an epoch) |
+
+## How to use it
+
+1. **Name your voice.** Open Train Voice Model under Build & Train in AI Tools and type a Voice name, such as Nova.
+2. **Add 10+ minutes of audio.** Pick recordings from your Library or press Record in the panel. Use clean, dry, solo voice, each clip at least 60 seconds, at least 10 minutes in total.
+3. **Set quality and visibility.** Slide Training quality from 10 epochs (Fast) to 350 (Studio); Balanced, at about 180, is the default. Keep the model Private or make it Public.
+4. **Confirm consent and start.** Turn on the consent switch and press Start Training. The chat shows the upload and every epoch, and the model is ready to pick under Yours in Voice Swap when it is done.
+
+<Frame>
+  <img src="/images/tools/train-voice-model-panel.webp" alt="The Train Voice Model panel" width="360" />
+</Frame>
+
+## Questions
+
+<AccordionGroup>
+  <Accordion title="How many tokens does Train Voice Model use?">
+    Train Voice Model costs 300 tokens plus 30 per epoch: 600 at the Fast end of 10 epochs, 5,700 at the default of about 180, and 10,800 at Studio's 350. The default run costs more than the 4,000 tokens the Creator plan adds each month, so on Creator choose fewer epochs or add a top-up, or use Pro, which adds 10,000. The panel shows the cost before you start.
+  </Accordion>
+  <Accordion title="When does a voice model sound worse?">
+    Train Voice Model is only as good as its recordings. Background music, noise, reverb and takes that stay on a few notes all lower quality, and a Fast run of 10 epochs trades fidelity for speed. A voice model also doesn't write or generate songs by itself; it re-sings vocals in Voice Swap. To sing brand-new songs in your voice, use Train Voice Clone with the AI Song Generator.
+  </Accordion>
+  <Accordion title="Can I train a voice model of someone else's voice?">
+    Only with their explicit consent. Train Voice Model asks you to confirm “This is my voice, or I have the singer's explicit consent”, and Start Training stays disabled until you switch it on. Train your own voice or the voice of a singer who has agreed, never a voice you have no permission to use. You need the rights to anything you upload.
+  </Accordion>
+  <Accordion title="Can other people use my voice model?">
+    Only if you choose Public. Train Voice Model keeps every new voice model Private by default, so only you can use it. A Public model appears in the Public tab for everyone, which means other people can pick your voice in Voice Swap.
+  </Accordion>
+  <Accordion title="How much audio do I need to train a voice model?">
+    Train Voice Model needs at least 10 minutes of clean, solo, dry voice in total, with no music behind it, and each clip should be at least 60 seconds long. Sing at varied pitches so the model hears your whole range. More material gives a more accurate voice, while background music or noise lowers quality. Train Voice Model accepts MP3, WAV, FLAC and M4A recordings.
+  </Accordion>
+  <Accordion title="How long does voice model training take?">
+    Train Voice Model runs as a background job, and a model is ready hours after you press Start Training, not minutes. Higher Training quality settings take longer: 10 epochs is the Fast end and 350 is Studio. The chat shows the upload and each epoch as it completes, and Soundverse notifies you when the model is ready.
+  </Accordion>
+</AccordionGroup>

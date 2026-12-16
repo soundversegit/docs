@@ -1,0 +1,227 @@
+---
+title: 'Earn with DNA'
+description: 'Get paid when people export music made with your DNA.'
+---
+
+## Connect Stripe
+
+The Earn section checks the current Stripe connection status.
+
+When no connection is present, it offers a Connect Stripe action.
+
+The action opens a Stripe Connect URL when the service returns one.
+
+If it cannot open the connection request, the UI reports an error.
+
+<img
+  src="/images/create/dna/19-earn-connect-stripe.png"
+  alt="Soundverse Earn screen before Stripe Connect is linked, showing Connect Stripe actions"
+/>
+
+## Connected account view
+
+When Stripe reports that the account is connected, the Earn page can show data from the DNA dashboard summary.
+
+The current UI can include lifetime earnings, recent earnings, usage, export data, and a path to the Stripe dashboard when that data is available.
+
+The exact dashboard values depend on the connected account and returned summary.
+
+## Where creator earnings come from
+
+The Earn history records protected creator earnings from two current sources:
+
+- **Paid DNA exports**: another creator completes a paid export for audio made with an eligible paid DNA.
+
+- **Fan Support**: a fan completes a one-time or monthly Stripe support payment for a creator from an eligible conversation.
+
+Creating a DNA, training a DNA, publishing a DNA, or generating audio does not by itself create a creator earning.
+
+An entry is created only after the payment provider reports a verified payment through the relevant product flow.
+
+The Earn balance is a creator-earnings ledger. It is not the same thing as the cash balance in a Stripe bank account.
+
+## Paid DNA export earnings
+
+When another creator pays to export audio made with a paid DNA, the current creator policy reserves **50% of the gross purchase payment** for the DNA creator.
+
+For example, if the product records a $10.00 paid DNA export, the protected creator share is $5.00 before any later refund or dispute adjustment.
+
+The buyer must complete the payment successfully. Opening a checkout page, closing it, or having a payment fail does not create an export earning.
+
+The creator can see the source as **Paid DNA export** in the Earn history once the ledger has recorded it.
+
+The price and license controls in the DNA experience can affect what is presented in the product, but they do not independently guarantee a sale, a ledger entry, a particular creator share, or a payout.
+
+## Fan Support earnings
+
+Fan Support is a direct support payment between people in an eligible Soundverse conversation. It is not a purchase of a DNA export and it does not grant ownership of the creator's work.
+
+The current one-time Fan Support presets are $2, $5, $10, and $25 USD. The current monthly presets are $3, $8, and $20 USD.
+
+For each verified Fan Support payment, the current creator policy reserves **75% of the gross support payment** for the recipient in the same protected creator-earnings ledger.
+
+For example, a verified $5.00 one-time support payment reserves $3.75 for the recipient before any later refund, dispute, or reversal adjustment.
+
+The platform records the creator's protected earning first. It does not attempt an immediate direct transfer to the recipient's Stripe account at the moment the fan pays.
+
+## Can a creator earn before connecting Stripe?
+
+Yes. A creator can have a protected earning recorded before they finish Stripe Connect onboarding.
+
+That lets a verified paid DNA export or Fan Support payment appear in the creator's Earn history even when the creator has not yet linked a payout account.
+
+Until Stripe setup is complete and the account is eligible, the balance cannot be sent as a payout. The history can show a note such as **Pending Stripe connection**, **Pending Stripe verification**, or **Payout setup required**.
+
+Connecting Stripe later does not turn a protected balance into an instant bank transfer. The payment still needs to meet the normal protection, eligibility, threshold, and scheduling conditions described below.
+
+## Connection states in Earn
+
+Earn can show several Stripe connection states. The wording is meant to tell you what to do next:
+
+- **Stripe not connected**: no payout account is linked yet. Earnings can still accrue, but a payout cannot be sent until you connect Stripe.
+
+- **Setup incomplete**: a Stripe account is linked, but onboarding still has steps to complete.
+
+- **Verification required**: Stripe needs more information before payments or payouts can be enabled.
+
+- **Verification pending**: Stripe is reviewing the submitted information.
+
+- **Payments restricted**: the linked account is not currently ready for payments or payouts. Review the Stripe setup for the specific requirement.
+
+- **Stripe connected**: the account is linked and the product reports it as connected. Stripe can still impose account, country, identity, banking, and payout requirements.
+
+Use the Stripe dashboard opened from Earn for account-specific requirements. Do not send Stripe login details, bank information, or identity documents through ordinary support messages.
+
+## Read the balance cards
+
+The cards in Earn describe different points in the creator-earnings lifecycle:
+
+- **Current creator balance**: the current protected creator balance recorded by the ledger after known adjustments. It is not a bank balance and is not automatically withdrawable.
+
+- **In payment protection**: earnings that are still inside the payment-protection period. They are intentionally held before becoming payout-eligible.
+
+- **Eligible after protection**: earnings whose protection period has ended. They still require a ready Stripe account, the minimum payout threshold, and an active payout path.
+
+- **Money accrued**: the running total of creator earnings that have been recorded in the ledger.
+
+- **Money paid**: the running total of creator earnings that have been recorded as paid out. It does not include money that is only protected or eligible.
+
+- **Historical paid-DNA estimate**: an analytics estimate that can appear in a live dashboard. It is not a replacement for the protected ledger balance or a promise of a future payout.
+
+The exact set of cards can vary between sandbox and live mode, and when the protected ledger is temporarily unavailable.
+
+## Understand the earning status in history
+
+Each Earn history row identifies a source, date, status, and amount. The current status labels mean:
+
+- **Payment protection**: the payment was recorded but remains inside the protection period.
+
+- **Ready for payout**: the ledger marks the creator amount eligible after protection. It is still subject to payout setup and schedule checks.
+
+- **Payout processing**: a payout is being processed against the ledger balance.
+
+- **Paid**: the ledger has recorded the payout as completed.
+
+- **Payment review**: the payment is being reviewed, such as after a refund or dispute event. The amount may be adjusted or reversed.
+
+- **Payout setup required**: the earning is recorded, but Stripe connection, verification, banking, or another payout prerequisite must be completed first.
+
+The history can also show a reversed amount. A reversal is an adjustment to the creator's earning after a verified refund, dispute, or other payment-provider event.
+
+## Earning-to-payout lifecycle
+
+The normal path is:
+
+1. A buyer completes a paid DNA export or a fan completes a support payment.
+
+2. The payment provider verifies the payment and the product records the creator's share in the protected ledger.
+
+3. The earning remains in **Payment protection** for the applicable protection period.
+
+4. The balance becomes **Ready for payout** when it is eligible, provided the payout setup is complete.
+
+5. A qualifying scheduled payout moves through **Payout processing** and then **Paid** when the ledger records completion.
+
+Not every payment reaches the final step. A refund, dispute, account restriction, missing payout setup, or unavailable payout schedule can change the status.
+
+## Manage payouts
+
+The connected Earn view provides a way to open Stripe for payout details, banking settings, and account requirements.
+
+Use Stripe and the current product information to manage those details.
+
+## Minimum payout threshold and next payout date
+
+The live Earn view shows the current **Minimum payout threshold**. The current default displayed by the product is **$50 USD**, unless the configured account summary supplies a different amount.
+
+Reaching the threshold is necessary but not sufficient for a payout. The amount must also be eligible after payment protection, the protected ledger must be available, and the Stripe account must be ready for payouts.
+
+When automatic payouts are enabled for a live account, the current product schedule is eligible balances at or above the displayed threshold on the **28th of each month**. The **Next payout date** shown in Earn is the source of truth for the current account.
+
+If Earn says **Not scheduled**, it can mean the balance has not met the conditions yet, automatic payouts are disabled, the account still needs Stripe setup, or the product cannot currently provide a payout schedule.
+
+Stripe and the receiving bank can still take additional time to make a completed payout available. The displayed schedule is not a guarantee of bank-arrival time.
+
+## When automatic payouts are disabled
+
+Earn can continue tracking protected and eligible balances even when automatic payouts are disabled.
+
+In that state, a visible balance is not an instruction to send a transfer yourself. It means the ledger has recorded creator earnings while the payout path is not automatically sending a transfer.
+
+Check the current in-product payout message and Stripe account state rather than assuming that an eligible balance will move on a particular date.
+
+## Test mode and live mode are separate
+
+Soundverse uses separate Stripe environments for testing and live payments.
+
+In **test or sandbox mode**, Stripe Connect and Checkout use Stripe test objects and test funds. Test earnings can be recorded in the sandbox ledger so the Earn flow can be validated, but test payouts are disabled and no real money is sent to a bank account.
+
+In **live mode**, Stripe Connect and Checkout use live Stripe objects. Live earnings and live payouts are kept separate from sandbox data.
+
+Do not mix a test Stripe account, test checkout URL, or test payment method with a live flow. A checkout created in one Stripe mode is not valid in the other.
+
+## Refunds, disputes, and balance changes
+
+An Earn balance can change after a payment is first recorded.
+
+If a buyer receives a refund or a payment is disputed, the corresponding creator earning can move into **Payment review** or be reversed. A reversal can reduce the current balance and can affect an amount that had been waiting for payout.
+
+This protection is intentional. It prevents a creator payout from being treated as final before the source payment is settled under the applicable payment rules.
+
+## Monthly Fan Support
+
+Monthly Fan Support uses a Stripe subscription rather than a one-time payment.
+
+The current product prevents a supporter from creating duplicate active monthly support for the same creator. If an active pledge already exists, the supporter should manage that pledge instead of starting a second one.
+
+Each successful monthly payment is handled as its own verified support payment for the creator-earnings ledger. A monthly pledge can change status when it is active, past due, canceling, canceled, expired, or unpaid.
+
+Canceling a future monthly pledge does not automatically rewrite the status of support payments that were already verified. Check the current subscription and payment records in the product and Stripe.
+
+## Important earnings boundary
+
+Connecting Stripe does not itself promise:
+
+- Payout eligibility
+
+- A royalty amount
+
+- A payout date
+
+- A minimum balance
+
+- A commercial right
+
+- A successful DNA review
+
+Those issues depend on the current product terms, license terms, account state, and Stripe requirements.
+
+They can also depend on payment protection, the configured threshold, refunds or disputes, the availability of the protected ledger, and whether automatic payouts are enabled.
+
+## What Earn does not replace
+
+Earn is not a tax return, invoice system, tax advisor, legal advisor, or bank statement.
+
+Stripe may request identity, business, bank, or tax information for the account. Provide accurate information directly to Stripe and seek qualified professional advice for tax, accounting, licensing, or legal questions that apply to you.
+
+For a payment or payout issue, keep the non-sensitive details that help support investigate: the source shown in Earn, visible status, approximate time and timezone, amount, and any non-secret Stripe or Soundverse reference shown by the product.
