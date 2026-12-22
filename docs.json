@@ -363,6 +363,17 @@
         ]
       },
       {
+        "group": "Soundverse Records",
+        "pages": [
+          "records/overview",
+          "records/release-with-us",
+          "records/royalties",
+          "records/claims-on-your-video",
+          "records/copyright-and-takedowns",
+          "records/contact"
+        ]
+      },
+      {
         "group": "Enterprise API",
         "pages": [
           "enterprise-api/faqs",
