@@ -67,6 +67,10 @@
       "pages": ["account/manage-your-account", "account/user-settings", "account/private-profile"]
     },
     {
+      "group": "Soundverse Records",
+      "pages": ["records/overview", "records/release-with-us", "records/royalties", "records/claims-on-your-video", "records/copyright-and-takedowns", "records/contact"]
+    },
+    {
       "group": " Enterprise Platform",
       "pages": [
         "enterprise-api/faqs"
