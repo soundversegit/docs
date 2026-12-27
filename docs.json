@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "Soundverse",
   "colors": {
-    "primary": "#9164ff",
-    "light": "#6E35EF",
-    "dark": "#6E35EF"
+    "primary": "#d14800",
+    "light": "#ff7a3d",
+    "dark": "#d14800"
   },
   "favicon": "/favicon.png",
   "redirects": [
