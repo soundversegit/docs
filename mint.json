@@ -13,12 +13,12 @@
     }
   ],
   "colors": {
-    "primary": "#9164ff",
-    "light": "#6E35EF",
-    "dark": "#6E35EF",
+    "primary": "#bd4100",
+    "light": "#ff7a3d",
+    "dark": "#d14800",
     "anchors": {
-      "from": "#6E35EF",
-      "to": "#9164ff"
+      "from": "#d14800",
+      "to": "#e70175"
     }
   },
   "topbarLinks": [
